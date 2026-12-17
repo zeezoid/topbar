@@ -6,24 +6,24 @@ Row {
     Text {
         text: "󰖩 "
         color: "#ffffff"
-        font.pixelSize: 16
+        font.pixelSize: 20
     }
 
     Text {
         text: "󰂯"
         color: "#ffffff"
-        font.pixelSize: 16
+        font.pixelSize: 20
     }
 
     Text {
         text: "󰈀 "
         color: "#ffffff"
-        font.pixelSize: 16
+        font.pixelSize: 20
     }
 
     Text {
         text: "󰒄 "
         color: "#ffffff"
-        font.pixelSize: 16
+        font.pixelSize: 20
     }
 }
