@@ -9,7 +9,20 @@ ShellRoot {
             right: true
         }
 
-        implicitHeight: 50
-        color: "#111111"
+        implicitHeight: 70
+        color: "transparent"
+
+        Rectangle {
+            anchors {
+                fill: parent
+                leftMargin: 12
+                rightMargin: 12
+                topMargin: 8
+                bottomMargin: 8
+            }
+
+            radius: 18
+            color: "#111111"
+        }
     }
 }
