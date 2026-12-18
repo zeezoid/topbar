@@ -16,8 +16,8 @@ PopupWindow {
     implicitWidth: 380
     implicitHeight: 400
 
-    // color: "transparent"
-    color: "red" // for testing
+    color: "transparent"
+    // color: "red" // for testing
 
     Rectangle {
     anchors.fill: parent
@@ -33,21 +33,7 @@ PopupWindow {
     spacing: 14
     
     // top level raw
-    RowLayout {
-        spacing: 10
-        Rectangle{
-            Layout.preferredHeight:30 ; radius:50; width:60; color: 'gray'; opacity: 0.98
-
-            RowLayout{
-            Text{ text: "󰂁 ";color:'white'; font.pixelSize: 22}
-            Text{ text: "80%";color:'white'; font.pixelSize: 16}
-        }
-        }
-
-        Rectangle{Layout.fillWidth:true ; Layout.preferredHeight:20 ; color: 'transparent'; }
-        Rectangle{Layout.fillWidth:true ; Layout.preferredHeight:20 ; color: 'transparent'; }
-    }
-    
+    Toprow{}
     RowLayout {
         spacing: 10
 
