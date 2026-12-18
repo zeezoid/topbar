@@ -33,7 +33,7 @@ PopupWindow {
     spacing: 14
     
     // top level raw
-    Toprow{}
+    TopRow{}
     RowLayout {
         spacing: 10
 
