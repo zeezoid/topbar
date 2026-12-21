@@ -1,5 +1,8 @@
 import "../modules"
+import QtQuick
 
-Network{}
-Audio{}
-Battery{}
+Row {
+    spacing: 10
+    Network{}
+    Audio{}
+}

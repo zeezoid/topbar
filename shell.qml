@@ -48,7 +48,7 @@ ShellRoot {
                 Center {
                     anchors.centerIn: parent
                 }
-                Center {
+                Right {
                     anchors.right: parent.right
                     anchors.verticalCenter: parent.verticalCenter
                 }
