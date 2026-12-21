@@ -1,6 +1,5 @@
 import "modules"
 import "popups"
-import "testing1"
 import Quickshell
 import QtQuick
 import QtQuick.Layouts

@@ -4,13 +4,13 @@ Row {
     spacing: 12
 
     Text {
-        text: "󰒄 "
+        text: "󱚻 "
         color: "#ffffff"
         font.pixelSize: 20
     }
 
     Text {
-        text: "󰖩 "
+        text: "󰒄 "
         color: "#ffffff"
         font.pixelSize: 20
     }
@@ -26,5 +26,4 @@ Row {
         color: "#ffffff"
         font.pixelSize: 20
     }
-
 }

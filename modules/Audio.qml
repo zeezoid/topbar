@@ -8,5 +8,4 @@ Row {
         color: "#ffffff"
         font.pixelSize: 20
     }
-
 }
