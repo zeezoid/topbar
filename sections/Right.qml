@@ -1,31 +1,39 @@
-
 import "../modules"
+import "../popups"
 import QtQuick
 
 Rectangle {
-    id: container
-    // color: "red"
+    id: rightSettingsButton
     radius: 18
-    color: hoverHandler.hovered ? "gray" : "transparent"
-
-    Behavior on color {
-        ColorAnimation {
-            duration: 100
-            easing.type: Easing.InOutQuad
-        }
-    }
-
     implicitWidth: row.implicitWidth + 20
     implicitHeight: row.implicitHeight + 2
+    property bool isSelected: false
+
+    // color: hoverHandler.hovered ? "gray" : "transparent"
+    color: (hoverHandler.hovered || isSelected)
+        ? "gray"
+        : "transparent"
 
     HoverHandler {
         id: hoverHandler
         onHoveredChanged: {
-            console.log("Hover:", hovered)
+            console.log("Right Hover:", hovered)
             }
         }
+    Behavior on color {
+            ColorAnimation {
+                duration: 100
+                easing.type: Easing.InOutQuad
+            }
+        }
+    TapHandler {
+        onTapped: {
+            rightSettingsButton.isSelected = !rightSettingsButton.isSelected
+            console.log("Right Clicked")
+            rightSettingsPopup.visible = !rightSettingsPopup.visible
+        }
+    }
 
-        
 
 
     // content row
@@ -39,4 +47,5 @@ Rectangle {
     }
 
    }
+
 

@@ -41,6 +41,8 @@ ShellRoot {
                     bottomMargin: 12
                 }
 
+                // sections
+
                 Left {
                     anchors.left: parent.left
                     anchors.verticalCenter: parent.verticalCenter
