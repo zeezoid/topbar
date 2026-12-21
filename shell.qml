@@ -17,6 +17,7 @@ ShellRoot {
         
         // visible bar
         Rectangle { 
+
             radius: 18
             opacity: 0.9
             color: "#111111"
@@ -32,20 +33,28 @@ ShellRoot {
             Item {
                 anchors.fill: parent
 
+                anchors {
+                            fill: parent
+                            leftMargin: 16
+                            rightMargin: 16
+                            topMargin: 12
+                            bottomMargin: 12
+                        }
+
                 Left {
                     anchors.left: parent.left
                     anchors.verticalCenter: parent.verticalCenter
                 }
-
                 Center {
                     anchors.centerIn: parent
                 }
-
                 Center {
                     anchors.right: parent.right
                     anchors.verticalCenter: parent.verticalCenter
                 }
             }
+
+
 
             }
 
