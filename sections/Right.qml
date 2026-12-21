@@ -1,22 +1,44 @@
+
 import "../modules"
 import QtQuick
 
-// Row {
-//     spacing: 12
-//     Network{}
-//     Audio{}
-// }
-
 Rectangle {
     id: container
-    color: mouseArea.containsMouse ? "blue" : "red"
+
+    color: "red"
     radius: 18
 
     implicitWidth: row.implicitWidth + 20
     implicitHeight: row.implicitHeight + 2
 
+    HoverHandler {
+        id: hoverHandler
+        onHoveredChanged: {
+            console.log("Hover:", hovered)
+            }
+        }
+        states: [
+            State {
+                name: "hovered"
+                when: hoverHandler.hovered
 
+                PropertyChanges {
+                    target: container
+                    color: "blue"
+                }
+            }
+        ]
+        transitions: [
+            Transition {
+                ColorAnimation {
+                    property: "color"
+                    duration: 100
+                    easing.type: Easing.InOutQuad
+                }
+            }
+        ]
 
+    // content row
     Row {
         id: row
         anchors.centerIn: parent
@@ -26,13 +48,5 @@ Rectangle {
         Audio {}
     }
 
-    HoverHandler {
-        id: mouseArea
-    }
+   }
 
-    Behavior on color {
-        ColorAnimation {
-            duration: 150
-        }
-    }
-}
