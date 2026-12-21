@@ -9,7 +9,7 @@ ShellRoot {
     property bool controlsOpen: false
 
     PanelWindow {
-        implicitHeight: 55
+        implicitHeight: 50
         // color: "transparent"
         color: "red"
         anchors {top: true; left: true; right: true}
@@ -26,20 +26,20 @@ ShellRoot {
                 fill: parent
                 leftMargin: 12
                 rightMargin: 12
-                topMargin: 8
-                bottomMargin: 8
+                topMargin: 5
+                bottomMargin: 5
             }
 
             Item {
                 anchors.fill: parent
 
                 anchors {
-                            fill: parent
-                            leftMargin: 16
-                            rightMargin: 16
-                            topMargin: 12
-                            bottomMargin: 12
-                        }
+                    fill: parent
+                    leftMargin: 16
+                    rightMargin: 16
+                    topMargin: 12
+                    bottomMargin: 12
+                }
 
                 Left {
                     anchors.left: parent.left
