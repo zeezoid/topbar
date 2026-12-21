@@ -1,7 +1,7 @@
 import QtQuick
 
 Text {
-    text: Qt.formatDateTime(new Date(), "ddd, dd MMM  hh:mm")
+    text: Qt.formatDateTime(new Date(), "ddd, dd MMM  hh:mm AP")
     color: "#ffffff"
     font.pixelSize: 18
 
@@ -11,7 +11,11 @@ Text {
         repeat: true
 
         onTriggered: {
-            parent.text = Qt.formatDateTime(new Date(), "ddd, dd MMM  hh:mm")
+            parent.text = Qt.formatDateTime(new Date(), "ddd, dd MMM  hh:mm AP")
         }
     }
 }
+
+// hh:mm AP => 05:51 PM
+// hh:mm ap => 05:51 pm
+// HH:mm => 17:51 (24-hour format)
