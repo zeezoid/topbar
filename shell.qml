@@ -1,4 +1,5 @@
 import "modules"
+import "sections"
 import "popups"
 import Quickshell
 import QtQuick
@@ -40,7 +41,8 @@ ShellRoot {
                 anchors.fill: parent
 
                 Item {width: 4}
-                Workspaces {}
+                // Workspaces {}
+                Left{}
                 Item {width: 1 ; Layout.fillWidth: true } //space
                 Clock {}
                 Item {width: 1 ; Layout.fillWidth: true } //space
