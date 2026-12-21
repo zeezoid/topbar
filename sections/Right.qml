@@ -4,9 +4,16 @@ import QtQuick
 
 Rectangle {
     id: container
-
     // color: "red"
     radius: 18
+    color: hoverHandler.hovered ? "gray" : "transparent"
+
+    Behavior on color {
+        ColorAnimation {
+            duration: 100
+            easing.type: Easing.InOutQuad
+        }
+    }
 
     implicitWidth: row.implicitWidth + 20
     implicitHeight: row.implicitHeight + 2
@@ -17,35 +24,8 @@ Rectangle {
             console.log("Hover:", hovered)
             }
         }
-        // states: [
-        //     State {
-        //         name: "hovered"
-        //         when: hoverHandler.hovered
-        //
-        //         PropertyChanges {
-        //             target: container
-        //             color: "blue"
-        //         }
-        //     }
-        // ]
-        // transitions: [
-        //     Transition {
-        //         ColorAnimation {
-        //             property: "color"
-        //             duration: 100
-        //             easing.type: Easing.InOutQuad
-        //         }
-        //     }
-        // ]
 
-        color: hoverHandler.hovered ? "gray" : "transparent"
-
-        Behavior on color {
-            ColorAnimation {
-                duration: 100
-                easing.type: Easing.InOutQuad
-            }
-        }
+        
 
 
     // content row
