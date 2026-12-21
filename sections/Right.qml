@@ -2,7 +2,7 @@ import "../modules"
 import QtQuick
 
 Row {
-    spacing: 10
+    spacing: 12
     Network{}
     Audio{}
 }
