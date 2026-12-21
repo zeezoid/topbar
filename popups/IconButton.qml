@@ -1,5 +1,6 @@
 import QtQuick
 import QtQuick.Controls
+import Qt5Compat.GraphicalEffects
 
 Rectangle {
     id: root
@@ -12,20 +13,21 @@ Rectangle {
     property int horizontalPadding: 10
     property int contentSpacing: 5
 
+    // Detect SVG paths automatically
+    readonly property bool isSvg: icon.toLowerCase().endsWith(".svg")
+
     signal clicked()
 
-    // width: 38
-    // height: 38
     width: autoWidth
-       ? contentRow.implicitWidth + horizontalPadding * 2
-       : 38
+        ? contentRow.implicitWidth + horizontalPadding * 2
+        : 38
 
     height: 38
     radius: width / 2
 
     color: mouseArea.containsMouse
-           ? Qt.lighter(buttonColor, 1.3)
-           : buttonColor
+        ? Qt.lighter(buttonColor, 1.3)
+        : buttonColor
 
     border.width: 1
     border.color: "#40FFFFFF"
@@ -43,41 +45,65 @@ Rectangle {
         }
     }
 
-    // Text {
-    //     anchors.centerIn: parent
-    //     text: root.icon
-    //     color: root.iconColor
-    //     font.pixelSize: 19
-    //     font.family: "Font Awesome 6 Free"
-    // }
-
     Row {
-    id: contentRow
-    anchors.centerIn: parent
-    spacing: root.contentSpacing
+        id: contentRow
 
-    Text {
-        text: root.icon
-        color: root.iconColor
-        font.pixelSize: 19
-        font.family: "Font Awesome 6 Free"
-        anchors.verticalCenter: parent.verticalCenter
-    }
+        anchors.centerIn: parent
+        spacing: root.contentSpacing
 
-    Text {
-        visible: root.label !== ""
-        text: root.label
-        color: root.iconColor
-        font.pixelSize: 13
-        anchors.verticalCenter: parent.verticalCenter
+        Item {
+            width: 19
+            height: 19
+
+            // SVG icon
+            Image {
+                id: svgSource
+
+                anchors.fill: parent
+                source: root.isSvg ? root.icon : ""
+                visible: root.isSvg
+                fillMode: Image.PreserveAspectFit
+                smooth: true
+            }
+
+            ColorOverlay {
+                anchors.fill: svgSource
+                source: svgSource
+                color: root.iconColor
+                visible: root.isSvg
+            }
+
+            // Nerd Font icon
+            Text {
+                anchors.centerIn: parent
+
+                visible: !root.isSvg
+
+                text: root.icon
+                color: root.iconColor
+                font.pixelSize: 19
+                font.family: "Font Awesome 6 Free"
+            }
+        }
+
+        Text {
+            visible: root.label !== ""
+
+            text: root.label
+            color: root.iconColor
+            font.pixelSize: 13
+
+            anchors.verticalCenter: parent.verticalCenter
+        }
     }
-}
 
     MouseArea {
         id: mouseArea
+
         anchors.fill: parent
         hoverEnabled: true
         cursorShape: Qt.PointingHandCursor
+
         onClicked: root.clicked()
     }
 }
