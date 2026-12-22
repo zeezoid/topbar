@@ -15,11 +15,13 @@ contentSpacing: 5
 ```
 
 note:
-`icon` accepts both svg paths for icons and nerdfonts
+`icon` accepts both svg paths for icons and nerdfonts.
 
 
-dependency: `Qt5Compat.GraphicalEffects` should be installed and avialable
+dependency: `Qt5Compat.GraphicalEffects` should be installed and avialable.
 
+
+  
 Install it using your distribution's package manager:
 
 Arch Linux
