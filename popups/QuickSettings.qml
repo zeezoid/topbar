@@ -26,7 +26,8 @@ PopupWindow {
     Rectangle {
         anchors.fill: parent
         radius: 45
-        color: "#000000"
+        // color: "#000000"
+        color: "#1C1C1C"
         // color:"Blue"
         // opacity: 0.98
         opacity: 1

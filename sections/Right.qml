@@ -5,13 +5,11 @@ import QtQuick
 Rectangle {
     id: rightSettingsButton
     radius: 18
-    implicitWidth: row.implicitWidth + 20
-    implicitHeight: row.implicitHeight + 2
+    implicitWidth: row.implicitWidth + 22
+    implicitHeight: row.implicitHeight + 8
     property bool isSelected: false
 
-    // color: hoverHandler.hovered ? "gray" : "transparent"
     color: (hoverHandler.hovered || isSelected)
-        // ? "gray"
         ? "#4D4B4A"
         : "transparent"
 
