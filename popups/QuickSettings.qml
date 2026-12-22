@@ -8,35 +8,18 @@ import QtQuick.Layouts
 
 
 PopupWindow {
-    id: rightSettingsPopup
-
     property Item anchorItem
 
-    visible: false
-
-    property Item anchorItem: rightSettingsButton
-
-    anchor.adjustment: PopupAdjustment.None
     anchor.item: anchorItem
 
     anchor.edges: Edges.Bottom | Edges.Right
     anchor.gravity: Edges.Bottom | Edges.Left
 
-    anchor.margins.top: 10
+    width: 320
+    height: 400
 
-    implicitWidth: 380
-    implicitHeight: 400
-
-    color: "transparent"
-
-    Rectangle {
-        anchors.fill: parent
-        radius: 18
-        color: "red"
-    }
+    color: "red"
 }
-
-
 
 
 

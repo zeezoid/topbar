@@ -28,9 +28,8 @@ Rectangle {
         }
     TapHandler {
         onTapped: {
-            rightSettingsButton.isSelected = !rightSettingsButton.isSelected
             console.log("Right Clicked")
-            rightSettingsPopup.visible = !rightSettingsPopup.visible
+            rightSettingsButton.isSelected = !rightSettingsButton.isSelected
         }
     }
 
@@ -41,9 +40,15 @@ Rectangle {
         id: row
         anchors.centerIn: parent
         spacing: 12
-
         Network {}
         Audio {}
+    }
+
+
+    QuickSettings {
+        id: quickSettings
+        anchorItem: rightSettingsButton
+        visible: rightSettingsButton.isSelected
     }
 
    }
