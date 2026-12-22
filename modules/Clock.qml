@@ -3,7 +3,7 @@ import QtQuick
 Text {
     text: Qt.formatDateTime(new Date(), "ddd, dd MMM  hh:mm AP")
     color: "#ffffff"
-    font.pixelSize: 18
+    font.pixelSize: 19
 
     Timer {
         interval: 1000
