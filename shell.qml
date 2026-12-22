@@ -9,6 +9,7 @@ ShellRoot {
     property bool controlsOpen: false
 
     PanelWindow {
+    // Window {
         implicitHeight: 50
         color: "transparent"
         // color: "red"

@@ -4,7 +4,7 @@ Row {
     spacing: 12
 
     Image {
-        source: "../icons/audio/audio-volume-high-symbolic.svg"
+        source: "../assets/icons/audio/audio-volume-high-symbolic.svg"
         width: 20
         height: 20
 

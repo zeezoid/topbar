@@ -40,6 +40,7 @@ Rectangle {
         spacing: 12
         Network {}
         Audio {}
+        Battery{}
     }
 
     // QuickSettings popup

@@ -6,7 +6,7 @@ Row{
     spacing: 12
 
     Image {
-        source: "../icons/network/network-wireless-signal-excellent-symbolic.svg"
+        source: "../assets/icons/network/network-wireless-signal-excellent-symbolic.svg"
         width: 20
         height: 20
 
@@ -14,7 +14,7 @@ Row{
         // anchors.topMargin: 4
     }
     Image {
-        source: "../icons/network/network-vpn-symbolic.svg"
+        source: "../assets/icons/network/network-vpn-symbolic.svg"
         width: 20
         height: 20
 
@@ -22,7 +22,7 @@ Row{
         // anchors.topMargin: 4
     }
     Image {
-        source: "../icons/network/bluetooth-active-symbolic.svg"
+        source: "../assets/icons/network/bluetooth-active-symbolic.svg"
         width: 20
         height: 20
 
@@ -30,7 +30,7 @@ Row{
         // anchors.topMargin: 4
     }
     Image {
-        source: "../icons/network/network-wired-symbolic.svg"
+        source: "../assets/icons/network/network-wired-symbolic.svg"
         width: 20
         height: 20
 

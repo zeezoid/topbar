@@ -19,20 +19,20 @@ RowLayout {
 
     IconButton {
         // icon: "󱣵"
-        icon: "../icons/toprow/screenshooter-symbolic.svg"
+        icon: "../assets/icons/toprow/screenshooter-symbolic.svg"
         iconColor: "white"
         onClicked: console.log("Screenshot")
     }
 
     IconButton {
         // icon: ""
-        icon: "../icons/toprow/emblem-system-symbolic.svg"
+        icon: "../assets/icons/toprow/emblem-system-symbolic.svg"
         onClicked: console.log("Settings")
     }
 
     IconButton {
         // icon: ""
-        icon: "../icons/toprow/system-shutdown-symbolic.svg"
+        icon: "../assets/icons/toprow/system-shutdown-symbolic.svg"
         onClicked: console.log("Power")
     }
 }
