@@ -10,8 +10,8 @@ ShellRoot {
 
     PanelWindow {
         implicitHeight: 50
-        color: "transparent"
-        // color: "red"
+        // color: "transparent"
+        color: "red"
         anchors {top: true; left: true; right: true}
 
         

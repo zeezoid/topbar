@@ -8,21 +8,51 @@ import QtQuick.Layouts
 
 
 PopupWindow {
+    id: popup
+
     property Item anchorItem
 
     anchor.item: anchorItem
-
     anchor.edges: Edges.Bottom | Edges.Right
-    anchor.gravity: Edges.Bottom | Edges.Left
+    anchor.gravity: Edges.Bottom | Edges.Right
 
-    width: 320
-    height: 400
+    implicitWidth: 320
+    implicitHeight: 400
 
-    color: "red"
+    anchor.margins {
+        right:10
+        top: 45
+    }
+    color: "Red"
+
+
+    Rectangle {
+        anchors.fill: parent
+        radius: 18
+        color: "pink"
+        // color: "#222222"
+        // opacity: 0.98
+
+        // animation
+        scale: popup.visible ? 1.0 : 0.95
+        opacity: popup.visible ? 1.0 : 0.0
+
+        Behavior on scale {
+            NumberAnimation {
+                duration: 160
+                easing.type: Easing.OutCubic
+            }
+        }
+
+        Behavior on opacity {
+            NumberAnimation {
+                duration: 160
+            }
+        }
+
+
+    }
 }
-
-
-
 
 
 
