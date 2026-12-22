@@ -14,7 +14,25 @@ horizontalPadding: 10
 contentSpacing: 5
 ```
 
-new feature:
-`icon` now accept svg paths for icons and styles the same way as nerdfonts
+note:
+`icon` accepts both svg paths for icons and nerdfonts
+
 
 dependency: `Qt5Compat.GraphicalEffects` should be installed and avialable
+
+Install it using your distribution's package manager:
+
+Arch Linux
+```
+sudo pacman -S qt6-5compat qt6-declarative
+```
+
+Debian / Ubuntu
+```
+sudo apt install qt6-5compat-dev
+```
+
+Fedora
+```
+sudo dnf install qt6-qt5compat
+
