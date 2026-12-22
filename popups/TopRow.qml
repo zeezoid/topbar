@@ -19,6 +19,8 @@ RowLayout {
 
     IconButton {
         icon: "󱣵"
+        // icon: "../icons/screenshooter-symbolic.svg"
+        iconColor: "white"
         onClicked: console.log("Screenshot")
     }
 

@@ -11,7 +11,8 @@ Rectangle {
 
     // color: hoverHandler.hovered ? "gray" : "transparent"
     color: (hoverHandler.hovered || isSelected)
-        ? "gray"
+        // ? "gray"
+        ? "#4D4B4A"
         : "transparent"
 
     HoverHandler {

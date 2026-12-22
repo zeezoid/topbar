@@ -7,7 +7,8 @@ Rectangle {
 
     property string icon: ""
     property color iconColor: "white"
-    property color buttonColor: "#555D69"
+    // property color buttonColor: "#555D69"
+    property color buttonColor: "#4D4B4A"
     property string label: ""
     property bool autoWidth: false
     property int horizontalPadding: 10

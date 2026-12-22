@@ -1,11 +1,11 @@
-##### IconButton.qml
+### IconButton.qml
 
-This provides an `IconButton {}` type for creating customizable buttons for the `Toprow.qml`
+This provides a type, `IconButton {}` for creating customizable buttons for the `Toprow.qml`
 
-Available properties:
+**Available properties:**
 
 ```
-icon: ""
+icon: "font/icon.svg"
 iconColor: "color"
 buttonColor: "buttonColor"
 label: "label"
@@ -14,15 +14,15 @@ horizontalPadding: 10
 contentSpacing: 5
 ```
 
-note:
+**note:**
+
 `icon` accepts both svg paths for icons and nerdfonts.
 
+**dependency:**
 
-dependency: `Qt5Compat.GraphicalEffects` should be installed and avialable.
+ `Qt5Compat.GraphicalEffects` should be installed and avialable.  
 
-
-  
-Install it using your distribution's package manager:
+#### Install it using your distribution's package manager:  
 
 Arch Linux
 ```
@@ -37,4 +37,6 @@ sudo apt install qt6-5compat-dev
 Fedora
 ```
 sudo dnf install qt6-qt5compat
+```
+
 
