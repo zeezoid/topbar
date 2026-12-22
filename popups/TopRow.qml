@@ -9,9 +9,11 @@ RowLayout {
     Layout.fillWidth: true // fill width
 
     IconButton{
-        icon: "󰂁"
+        // icon: "󰂁"
+        icon: "../assets/icons/battery/battery-level-70-charging-symbolic.svg" 
+        iconColor: "#dedddf"
         autoWidth: true
-        label: "85%"
+        label: "70%"
         onClicked: console.log("battery")
     }
 
