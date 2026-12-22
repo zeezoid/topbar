@@ -34,7 +34,6 @@ Rectangle {
     }
 
 
-
     // content row
     Row {
         id: row
@@ -44,7 +43,7 @@ Rectangle {
         Audio {}
     }
 
-
+    // QuickSettings popup
     QuickSettings {
         id: quickSettings
         anchorItem: rightSettingsButton
