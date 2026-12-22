@@ -1,4 +1,4 @@
-import "component"
+import "../components"
 import QtQuick
 import Quickshell
 import QtQuick.Layouts
@@ -8,13 +8,12 @@ RowLayout {
     spacing: 10
     Layout.fillWidth: true // fill width
 
-        IconButton{
-            icon: "󰂁"
-            autoWidth: true
-            label: "85%"
-            onClicked: console.log("battery")
-
-        }
+    IconButton{
+        icon: "󰂁"
+        autoWidth: true
+        label: "85%"
+        onClicked: console.log("battery")
+    }
 
     Item {Layout.fillWidth: true} // fill the middle
 
@@ -37,14 +36,3 @@ RowLayout {
         onClicked: console.log("Power")
     }
 }
-
-
-    // }
-
-
-
-
-    // Rectangle{Layout.fillWidth:true ; Layout.preferredHeight:20 ; color: 'transparent'; }
-    // Rectangle{Layout.fillWidth:true ; Layout.preferredHeight:20 ; color: 'transparent'; }
-
-
