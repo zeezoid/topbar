@@ -95,7 +95,7 @@ Rectangle {
 
             text: root.label
             color: root.iconColor
-            font.pixelSize: 13
+            font.pixelSize: 15
 
             anchors.verticalCenter: parent.verticalCenter
         }

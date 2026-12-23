@@ -1,4 +1,5 @@
 import "../sections"
+import "../components"
 import QtQuick
 import Quickshell
 import QtQuick.Layouts
@@ -11,8 +12,8 @@ PopupWindow {
     anchor.edges: Edges.Bottom | Edges.Right
     anchor.gravity: Edges.Bottom | Edges.Right
     // invisible rectangle
-    implicitWidth: 380
-    implicitHeight: 400
+    implicitWidth: 480
+    implicitHeight: 430
     
     color: "transparent"
     // color: "red" // for testing
@@ -40,63 +41,37 @@ PopupWindow {
             spacing:14
 
             TopRow{}
-            
+            SettingSlider{}
+
             //first raw
             RowLayout{
                 spacing:14
-                Rectangle{
-                    Layout.fillWidth: true
-                    Layout.preferredHeight: 80
-                    radius: 12
-                    color: "Red"
-                }
-                Rectangle{
-                    Layout.fillWidth: true
-                    Layout.preferredHeight: 80
-                    radius: 12
-                    color: "Red"
-                }
-            }
+                QuickSettingButton{}
+                QuickSettingButton{}
+                           }
 
 
             //second raw
             RowLayout{
                 spacing:14
-                Rectangle{
-                    Layout.fillWidth: true
-                    Layout.preferredHeight: 80
-                    radius: 12
-                    color: "Red"
-                }
-                Rectangle{
-                    Layout.fillWidth: true
-                    Layout.preferredHeight: 80
-                    radius: 12
-                    color: "Red"
-                }
+                QuickSettingButton{}
+                QuickSettingButton{}
+
             }
-
-
+            
             //third raw
             RowLayout{
                 spacing:14
-                Rectangle{
-                    Layout.fillWidth: true
-                    Layout.preferredHeight: 80
-                    radius: 12
-                    color: "Red"
-                }
-                Rectangle{
-                    Layout.fillWidth: true
-                    Layout.preferredHeight: 80
-                    radius: 12
-                    color: "Red"
-                }
+                QuickSettingButton{}
+                QuickSettingButton{}
+
             }
 
 
 
         }
 
+                QuickSettingButton{}
+                QuickSettingButton{}
     }
 }
