@@ -5,13 +5,20 @@ import Quickshell.Io
 
 Item{
     id: root
-    // property string capacity: batteryFile.text().trim() 
-    property int capacity: Math.min(Number(batteryFile.text().trim()), 100) 
-    property string icon: capacity > 75 ? ""
-                        : capacity > 60 ? ""
-                        : capacity > 40 ? ""
-                        : ""
-
+    property int capacity: Math.min(Number(batteryFile.text().trim()), 100) // max 100, so it doesn't show 101 
+    // property int capacity: 11
+    property string icon: capacity >= 100 ? "../assets/icons/battery/battery-level-100-symbolic.svg"
+                        : capacity >= 90 ? "../assets/icons/battery/battery-level-100-symbolic.svg" 
+                        : capacity >= 80 ? "../assets/icons/battery/battery-level-90-symbolic.svg" 
+                        : capacity >= 70 ? "../assets/icons/battery/battery-level-80-symbolic.svg" 
+                        : capacity >= 60 ? "../assets/icons/battery/battery-level-70-symbolic.svg" 
+                        : capacity >= 50 ? "../assets/icons/battery/battery-level-60-symbolic.svg" 
+                        : capacity >= 40 ? "../assets/icons/battery/battery-level-50-symbolic.svg" 
+                        : capacity >= 30 ? "../assets/icons/battery/battery-level-40-symbolic.svg" 
+                        : capacity >= 20 ? "../assets/icons/battery/battery-level-30-symbolic.svg" 
+                        : capacity >= 10 ? "../assets/icons/battery/battery-level-20-symbolic.svg" 
+                        : capacity > 0 ? "../assets/icons/battery/battery-level-10-symbolic.svg" 
+                        : "../assets/icons/battery/battery-level-0-symbolic.svg"
 
     FileView {
         id: batteryFile

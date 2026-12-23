@@ -17,6 +17,7 @@ ColumnLayout{
             Layout.preferredHeight: 20
             // radius: 12
             color: "transparent"
+            // color: "red"
             Image {
                 id: audio
                 anchors.fill: parent

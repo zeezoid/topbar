@@ -15,8 +15,8 @@ PopupWindow {
     implicitWidth: 480
     implicitHeight: 430
     
-    // color: "transparent"
-    color: "red" // for testing
+    color: "transparent"
+    // color: "red" // for testing
     
     anchor.margins {
         right:10
@@ -66,8 +66,6 @@ PopupWindow {
                 QuickSettingButton{}
 
             }
-
-
 
         }
 

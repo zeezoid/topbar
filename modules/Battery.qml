@@ -1,3 +1,4 @@
+import "../services"
 import QtQuick
 
 Row {
@@ -5,7 +6,7 @@ Row {
 
     Image {
         // source: "../assets/icons/network/network-wireless-signal-excellent-symbolic.svg"
-        source: "../assets/icons/battery/battery-level-70-charging-symbolic.svg"
+        source: BatteryService.icon
         width: 20
         height: 20
         }
