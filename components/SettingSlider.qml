@@ -7,17 +7,64 @@ import QtQuick.Layouts
 ColumnLayout{
     spacing:12
 
-    Rectangle{
-        Layout.fillWidth: true
-        Layout.preferredHeight: 8
-        radius: 12
-        color: "Red"
+    RowLayout{
+        Rectangle{
+            Layout.fillWidth: true
+            Layout.preferredHeight: 30
+            // radius: 12
+            color: "Red"
+        }
+        Rectangle{
+            Layout.fillWidth: true
+            Layout.preferredHeight: 30
+            Layout.preferredWidth: 10
+            radius: 12
+            color: "Red"
+        }
     }
-    Rectangle{
-        Layout.fillWidth: true
-        Layout.preferredHeight: 8
-        radius: 12
-        color: "Red"
+
+
+    // brightness
+    RowLayout{
+        Rectangle{
+            Layout.fillWidth: true
+            Layout.preferredHeight: 30
+            // radius: 12
+            color: "Red"
+        }
+        Rectangle{
+            Layout.fillWidth: true
+            Layout.preferredHeight: 30
+            Layout.preferredWidth: 10
+            radius: 12
+            color: "Red"
+        }
     }
+
+
+
+
+
+
+
+
+
+
+
+
+
+    // Rectangle{
+    //     Layout.fillWidth: true
+    //     Layout.preferredHeight: 10
+    //     radius: 12
+    //     color: "Red"
+    // }
+   
+    // Rectangle{
+    //     Layout.fillWidth: true
+    //     Layout.preferredHeight: 10
+    //     radius: 12
+    //     color: "Red"
+    // }
 
 }
