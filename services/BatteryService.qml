@@ -5,10 +5,12 @@ import Quickshell.Io
 
 Item{
     id: root
-    property string num: "69" 
-    property string other: "420" 
     // property string capacity: batteryFile.text().trim() 
-    property string capacity: Math.min(Number(batteryFile.text().trim()), 100) 
+    property int capacity: Math.min(Number(batteryFile.text().trim()), 100) 
+    property string icon: capacity > 75 ? ""
+                        : capacity > 60 ? ""
+                        : capacity > 40 ? ""
+                        : ""
 
 
     FileView {
