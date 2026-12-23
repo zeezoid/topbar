@@ -39,6 +39,14 @@ ColumnLayout{
                 from:0
                 to:100
                 stepSize:1
+                handle: Rectangle {
+                    width: 20
+                    height: 20
+                    radius: 10
+                    x: audioSlider.leftPadding + audioSlider.visualPosition * (audioSlider.availableWidth - width)
+                    y: audioSlider.topPadding + (audioSlider.availableHeight - height) / 2
+                } 
+
             }
         }
     }
@@ -67,11 +75,24 @@ ColumnLayout{
             radius: 12
             color: "transparent"
             Slider{
-                id:brightnesSlider
+                id:brightnessSlider
                 anchors.fill:parent
                 from:0
                 to:100
                 stepSize:1
+
+                handle: Rectangle {
+                    width: 20
+                    height: 20
+                    radius: 10
+                    x: brightnessSlider.leftPadding + brightnessSlider.visualPosition * (brightnessSlider.availableWidth - width)
+                    y: brightnessSlider.topPadding + (brightnessSlider.availableHeight - height) / 2
+                } 
+
+
+
+
+
             }
         }
     }
