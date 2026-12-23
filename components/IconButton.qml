@@ -7,7 +7,6 @@ Rectangle {
 
     property string icon: ""
     property color iconColor: "white"
-    // property color buttonColor: "#555D69"
     property color buttonColor: "#4D4B4A"
     property string label: ""
     property bool autoWidth: false
@@ -19,9 +18,13 @@ Rectangle {
 
     signal clicked()
 
-    width: autoWidth
-        ? contentRow.implicitWidth + horizontalPadding * 2
-        : 38
+    property int customWidth: 0
+
+    width: customWidth > 0
+           ? customWidth
+           : autoWidth
+             ? contentRow.implicitWidth + horizontalPadding * 2
+             : 38
 
     height: 38
     radius: width / 2
