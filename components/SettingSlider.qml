@@ -77,7 +77,7 @@ ColumnLayout{
             Slider{
                 id:brightnessSlider
                 anchors.fill:parent
-                from:0
+                from:1
                 to:100
                 stepSize:1
 
