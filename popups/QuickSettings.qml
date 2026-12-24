@@ -79,6 +79,10 @@ PopupWindow {
         anchors.fill:parent
         color:"transparent"
         ColumnLayout{
+            anchors {
+                left:parent.left
+                bottom:parent.bottom
+            }
             Text{
                 text: BatteryService.state === "Discharging" ? "b:Dis"
                     : BatteryService.state === "Charging" ? "b:Char"
