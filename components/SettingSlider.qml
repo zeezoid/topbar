@@ -89,6 +89,11 @@ ColumnLayout{
                 from:1
                 to:100
                 stepSize:1
+                value: BrightnessService.brightness // feed the brightness value
+                onValueChanged:{
+                    console.log("brightness : ", value)
+                    BrightnessService.setBrightness(value) // change the brightness
+                }
 
                 handle: Rectangle {
                     width: 20

@@ -47,13 +47,7 @@ Item {
 
 
 
-
-
-
-
-
-
-    //////
+    // set volume
     function setVolume(value) {
         volumeTimer.value = value
         volumeTimer.restart()
@@ -82,81 +76,4 @@ Item {
         id: setVolumeProc
     }
     //////
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-///////////////////////////////////////////////////////////////////////////////////////////
-    // function setVolume(value) {
-    //     setVolumeProc.command = [
-    //         "wpctl",
-    //         "set-volume",
-    //         "@DEFAULT_AUDIO_SINK@",
-    //         (value / 100).toString()
-    //     ]
-    //
-    //     setVolumeProc.running = true
-    // } 
-    // Process {
-    //     id:setVolumeProc
-    // }
-///////////////////////////////////////////////////////////////////////////////////////////
 }
-
-
-//
-// Item {
-//     id: root
-//
-//     function setVolume(value) {
-//         volumeTimer.value = value
-//         volumeTimer.restart()
-//     }
-//
-//     Timer {
-//         id: volumeTimer
-//         interval: 100
-//         repeat: false
-//
-//         property int value: 0
-//
-//         onTriggered: {
-//             setVolumeProc.command = [
-//                 "wpctl",
-//                 "set-volume",
-//                 "@DEFAULT_AUDIO_SINK@",
-//                 (value / 100).toString()
-//             ]
-//
-//             setVolumeProc.running = true
-//         }
-//     }
-//
-//     Process {
-//         id: setVolumeProc
-//     }
-// }
