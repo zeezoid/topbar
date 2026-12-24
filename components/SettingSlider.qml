@@ -10,10 +10,9 @@ ColumnLayout{
     
     // audio
     RowLayout{
+        // audio icon
         Rectangle{
             Layout.fillWidth: true
-            // not sure yet about the layout sizes
-            // Layout.preferredHeight: 30
             Layout.preferredHeight: 20
             // radius: 12
             color: "transparent"
@@ -26,14 +25,15 @@ ColumnLayout{
                 fillMode: Image.PreserveAspectFit
                 smooth: true
             }
-
         }
+        // audio slider
         Rectangle{
             Layout.fillWidth: true
             Layout.preferredHeight: 30
             Layout.preferredWidth: 10
-            radius: 12
+            // radius: 12
             color: "transparent"
+            // color: "red"
             Slider{
                 id:audioSlider
                 anchors.fill:parent
@@ -47,7 +47,6 @@ ColumnLayout{
                     x: audioSlider.leftPadding + audioSlider.visualPosition * (audioSlider.availableWidth - width)
                     y: audioSlider.topPadding + (audioSlider.availableHeight - height) / 2
                 } 
-
             }
         }
     }
@@ -55,6 +54,7 @@ ColumnLayout{
 
     // brightness
     RowLayout{
+        // brightness icon
         Rectangle{
             Layout.fillWidth: true
             Layout.preferredHeight: 20
@@ -69,11 +69,12 @@ ColumnLayout{
                 smooth: true
             }
         }
+        // brightness slider
         Rectangle{
             Layout.fillWidth: true
             Layout.preferredHeight: 30
             Layout.preferredWidth: 10
-            radius: 12
+            // radius: 12
             color: "transparent"
             Slider{
                 id:brightnessSlider
@@ -89,11 +90,6 @@ ColumnLayout{
                     x: brightnessSlider.leftPadding + brightnessSlider.visualPosition * (brightnessSlider.availableWidth - width)
                     y: brightnessSlider.topPadding + (brightnessSlider.availableHeight - height) / 2
                 } 
-
-
-
-
-
             }
         }
     }
