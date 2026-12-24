@@ -6,11 +6,12 @@ import Quickshell.Io
 Item{
     id: root
     property string state: batteryStateFile.text().trim()
-    property string icon_state: state === "Charging" ? "-charging"
+    property string icon_state: capacity >= 90 && state === "Charging" ? "-charged"
+                              : state === "Charging" ? "-charging"
                               : state === "Not charging" ? "-plugged-in"
                               : ""
-    // property int capacity: Math.min(Number(batteryCapacityFile.text().trim()), 100) // max 100, so it doesn't show 101 
-    property int capacity: 80
+    property int capacity: Math.min(Number(batteryCapacityFile.text().trim()), 100) // max 100, so it doesn't show 101 
+    // property int capacity: 90
     // change icon according to battery capacity
     property string icon: capacity >= 100 ? "../assets/icons/battery/battery-level-100" + icon_state + "-symbolic.svg"
                         : capacity >= 90 ? "../assets/icons/battery/battery-level-100" + icon_state + "-symbolic.svg" 
@@ -37,7 +38,7 @@ Item{
     }
   
     Timer {
-        interval: 5000
+        interval: 2000
         running: true
         repeat: true
         onTriggered:{
