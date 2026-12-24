@@ -22,7 +22,7 @@ ColumnLayout{
             Image {
                 id: audio
                 anchors.fill: parent
-                source: "/home/zeezoid/.config/quickshell/topbar/assets/icons/audio/audio-volume-high-symbolic.svg"
+                source: AudioService.icon 
                 visible: true
                 fillMode: Image.PreserveAspectFit
                 smooth: true

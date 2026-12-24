@@ -19,10 +19,13 @@ RowLayout {
         label: BatteryService.capacity + "%" 
         onClicked: console.log("Battery button clicked")
     }
+
     /////////////////////////////////////////////////////////////////////////
     // debugging text
     Text{
-        text:"b:"+BatteryService.state
+        text: BatteryService.state === "Discharging" ? "b:Dis"
+            : BatteryService.state === "Charging" ? "b:Char"
+            : "b:"+BatteryService.state
         color:"red"
         font.pixelSize:22
     }
