@@ -43,6 +43,9 @@ ColumnLayout{
                 to:100
                 stepSize:1
                 value: AudioService.volume // feed the volume value
+                onValueChanged:{
+                    console.log("aud changed")
+                }
                 handle: Rectangle {
                     width: 20
                     height: 20
