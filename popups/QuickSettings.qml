@@ -1,4 +1,5 @@
 import "../sections"
+import "../services"
 import "../components"
 import QtQuick
 import Quickshell
@@ -26,11 +27,6 @@ PopupWindow {
     // color: "red" // for testing
 
 
-    Rectangle{
-        implicitHeight:45
-        Layout.fillWidth:true
-        color:"Blue"
-    }
  
     // visible rectangle
     Rectangle {
@@ -70,4 +66,43 @@ PopupWindow {
         }
 
     }
+
+
+
+
+
+
+
+/////////////////////////////////////////////////////////////////////////
+// debugging text ///////////////////////////////////////////////////////
+    Rectangle{
+        anchors.fill:parent
+        color:"transparent"
+        ColumnLayout{
+            Text{
+                text: BatteryService.state === "Discharging" ? "b:Dis"
+                    : BatteryService.state === "Charging" ? "b:Char"
+                    : "battery:"+BatteryService.state
+                color:"red"
+                font.pixelSize:22
+            }
+            Text{
+                text:"audio:"+AudioService.volume
+                color:"red"
+                font.pixelSize:22
+            }
+            Text{
+                text:"brightness:"+BrightnessService.brightness
+                color:"red"
+                font.pixelSize:22
+            }
+        }
+    }
+
+/////////////////////////////////////////////////////////////////////////
+
+
+
+
+
 }
