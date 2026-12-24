@@ -19,6 +19,11 @@ RowLayout {
         label: BatteryService.capacity + "%" 
         onClicked: console.log("Battery button clicked")
     }
+    Text{
+        text:BatteryService.state
+        color:"red"
+        font.pixelSize:22
+    }
 
     Item {Layout.fillWidth: true} // fill the middle
 

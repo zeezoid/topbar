@@ -5,6 +5,7 @@ import Quickshell.Io
 
 Item{
     id: root
+    property string state: batteryStateFile.text().trim()
     property int capacity: Math.min(Number(batteryCapacityFile.text().trim()), 100) // max 100, so it doesn't show 101 
     // property int capacity: 11
     // change icon according to battery capacity
@@ -26,11 +27,19 @@ Item{
         id: batteryCapacityFile
         path: "/sys/class/power_supply/BAT0/capacity"
     }
+    //read battery state file
+    FileView{
+        id:batteryStateFile
+        path: "/sys/class/power_supply/BAT0/status"
+    }
   
     Timer {
         interval: 5000
         running: true
         repeat: true
-        onTriggered: batteryCapacityFile.reload()
+        onTriggered:{
+            batteryCapacityFile.reload()
+            batteryStateFile.reload()
+        }
     }
 }
