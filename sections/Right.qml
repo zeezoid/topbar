@@ -27,7 +27,7 @@ Rectangle {
         }
     TapHandler {
         onTapped: {
-            console.log("Right Clicked")
+            console.log("Right Section Clicked")
             rightSettingsButton.isSelected = !rightSettingsButton.isSelected
         }
     }

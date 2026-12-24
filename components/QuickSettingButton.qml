@@ -5,13 +5,14 @@ import QtQuick.Layouts
 Rectangle{
     Layout.fillWidth: true
     Layout.preferredHeight: 70
-    radius: 50
+
     color: "#67A2EA"
+    radius: 50
     // color: "red"
 
         RowLayout{
             anchors.fill:parent
-            spacing:2
+            spacing:3
             Rectangle{
                 Layout.fillWidth:true
                 Layout.fillHeight:true
@@ -21,6 +22,11 @@ Rectangle{
                 // color: "transparent"
                 topLeftRadius:50
                 bottomLeftRadius:50
+
+                // Text{
+                //     anchors.centerIn:parent
+                //     text:"lol"
+                // }
             }
 
             Rectangle{
@@ -32,6 +38,12 @@ Rectangle{
                 // color: "transparent"
                 topRightRadius:50
                 bottomRightRadius:50
+
+                Image{
+                    anchors.centerIn:parent
+                    source:"../assets/icons/navigation/go-next-symbolic.svg"
+                    scale: 1.5
+                }
             }
         }
 }
