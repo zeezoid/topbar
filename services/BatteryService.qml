@@ -6,7 +6,9 @@ import Quickshell.Io
 Item{
     id: root
     property string state: batteryStateFile.text().trim()
-    property string icon_state: capacity >= 90 && state === "Charging" ? "-charged"
+    // icon state
+    property string icon_state: capacity === 100 && state === "Full" ? "-charged"
+                              : capacity >= 90 && state === "Charging" ? "-charged"
                               : state === "Charging" ? "-charging"
                               : state === "Not charging" ? "-plugged-in"
                               : ""
