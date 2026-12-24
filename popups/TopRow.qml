@@ -20,9 +20,15 @@ RowLayout {
         onClicked: console.log("Battery button clicked")
     }
     Text{
-        text:BatteryService.state
+        text:"b:"+BatteryService.state
         color:"red"
         font.pixelSize:22
+    }
+    Text{
+        text:"a:"+AudioService.volume
+        color:"red"
+        font.pixelSize:22
+
     }
 
     Item {Layout.fillWidth: true} // fill the middle
