@@ -61,7 +61,7 @@ Item {
 
     Timer {
         id: volumeTimer
-        interval: 100
+        interval: 60
         repeat: false
 
         property int value: 0

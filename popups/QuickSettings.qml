@@ -8,30 +8,37 @@ import QtQuick.Layouts
 PopupWindow {
     id: popup
     property Item anchorItem
+
     anchor.item: anchorItem
     anchor.edges: Edges.Bottom | Edges.Right
     anchor.gravity: Edges.Bottom | Edges.Right
     // invisible rectangle
     implicitWidth: 480
     implicitHeight: 430
-    
-    color: "transparent"
-    // color: "red" // for testing
-    
+
     anchor.margins {
         right:10
         top: 45
+    }
+
+
+    color: "transparent"
+    // color: "red" // for testing
+
+
+    Rectangle{
+        implicitHeight:45
+        Layout.fillWidth:true
+        color:"Blue"
     }
  
     // visible rectangle
     Rectangle {
         anchors.fill: parent
         radius: 45
-        color: "#1C1C1C"
-        // color: "#000000"
-        // color: "#1e1e1e"
-        // color:"Green"
-        // color:"Blue"
+        // color: Qt.rgba(0.1, 0.1, 0.1, 0.8) // tint glass
+        color: "#1C1C1C" // black general 
+        // color: "#33151515" // glass
 
         // main Column
         ColumnLayout{
@@ -47,25 +54,19 @@ PopupWindow {
                 spacing:14
                 QuickSettingButton{}
                 QuickSettingButton{}
-                           }
-
-
+            }
             //second raw
             RowLayout{
                 spacing:14
                 QuickSettingButton{}
                 QuickSettingButton{}
-
             }
-            
             //third raw
             RowLayout{
                 spacing:14
                 QuickSettingButton{}
                 QuickSettingButton{}
-
             }
-
         }
 
     }
