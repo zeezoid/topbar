@@ -12,7 +12,7 @@ Item {
 
 
     property int volume: 0
-
+    // responsive icon
     property string icon : volume >= 80 ? "../assets/icons/audio/audio-volume-high-symbolic.svg"
                          : volume >= 50 ? "../assets/icons/audio/audio-volume-medium-symbolic.svg"
                          : volume > 0 ? "../assets/icons/audio/audio-volume-low-symbolic.svg"
@@ -27,7 +27,6 @@ Item {
             "sh", "-c",
             "wpctl get-volume @DEFAULT_AUDIO_SINK@ | awk '{printf \"%d\", $2 * 100}'"
         ]
-
         stdout: StdioCollector {
             onStreamFinished: {
                 root.volume = parseInt(text.trim()) || 0
@@ -35,31 +34,10 @@ Item {
         }
     }
 
-
-
     Component.onCompleted: getVolume.running = true
 
-
-
-///////////////////////////////////////////////////////////////////////////////////////////
-   function setVolume(value) {
-        setVolumeProc.command = [
-            "wpctl",
-            "set-volume",
-            "@DEFAULT_AUDIO_SINK@",
-            (value / 100).toString()
-        ]
-
-        setVolumeProc.running = true
-    } 
-    Process {
-        id:setVolumeProc
-    }
-///////////////////////////////////////////////////////////////////////////////////////////
-
-
     Timer {
-        interval: 500
+        interval: 50
         running: true
         repeat: true
         triggeredOnStart: true
@@ -67,47 +45,118 @@ Item {
     }
 
 
+
+
+
+
+
+
+
+
+    //////
+    function setVolume(value) {
+        volumeTimer.value = value
+        volumeTimer.restart()
+    }
+
+    Timer {
+        id: volumeTimer
+        interval: 100
+        repeat: false
+
+        property int value: 0
+
+        onTriggered: {
+            setVolumeProc.command = [
+                "wpctl",
+                "set-volume",
+                "@DEFAULT_AUDIO_SINK@",
+                (value / 100).toString()
+            ]
+
+            setVolumeProc.running = true
+        }
+    }
+
+    Process {
+        id: setVolumeProc
+    }
+    //////
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+///////////////////////////////////////////////////////////////////////////////////////////
+    // function setVolume(value) {
+    //     setVolumeProc.command = [
+    //         "wpctl",
+    //         "set-volume",
+    //         "@DEFAULT_AUDIO_SINK@",
+    //         (value / 100).toString()
+    //     ]
+    //
+    //     setVolumeProc.running = true
+    // } 
+    // Process {
+    //     id:setVolumeProc
+    // }
+///////////////////////////////////////////////////////////////////////////////////////////
 }
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-// Process {
-//         id: audioProc
+//
+// Item {
+//     id: root
+//
+//     function setVolume(value) {
+//         volumeTimer.value = value
+//         volumeTimer.restart()
 //     }
 //
-// Timer {
-//     id: volumeTimer
-//     interval: 30
-//     repeat: false
+//     Timer {
+//         id: volumeTimer
+//         interval: 100
+//         repeat: false
 //
-//     onTriggered: {
-//         audioProc.exec({
-//             command: [
+//         property int value: 0
+//
+//         onTriggered: {
+//             setVolumeProc.command = [
 //                 "wpctl",
 //                 "set-volume",
 //                 "@DEFAULT_AUDIO_SINK@",
-//                 audio.value.toFixed(0) + "%"
+//                 (value / 100).toString()
 //             ]
-//         })
+//
+//             setVolumeProc.running = true
+//         }
+//     }
+//
+//     Process {
+//         id: setVolumeProc
 //     }
 // }
-
-
-
-// wpctl set-volume @DEFAULT_AUDIO_SINK@ +2%
-
