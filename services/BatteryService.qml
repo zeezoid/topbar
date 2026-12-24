@@ -5,8 +5,9 @@ import Quickshell.Io
 
 Item{
     id: root
-    property int capacity: Math.min(Number(batteryFile.text().trim()), 100) // max 100, so it doesn't show 101 
+    property int capacity: Math.min(Number(batteryCapacityFile.text().trim()), 100) // max 100, so it doesn't show 101 
     // property int capacity: 11
+    // change icon according to battery capacity
     property string icon: capacity >= 100 ? "../assets/icons/battery/battery-level-100-symbolic.svg"
                         : capacity >= 90 ? "../assets/icons/battery/battery-level-100-symbolic.svg" 
                         : capacity >= 80 ? "../assets/icons/battery/battery-level-90-symbolic.svg" 
@@ -20,8 +21,9 @@ Item{
                         : capacity > 0 ? "../assets/icons/battery/battery-level-10-symbolic.svg" 
                         : "../assets/icons/battery/battery-level-0-symbolic.svg"
 
+    //read battery capacity file
     FileView {
-        id: batteryFile
+        id: batteryCapacityFile
         path: "/sys/class/power_supply/BAT0/capacity"
     }
   
@@ -29,6 +31,6 @@ Item{
         interval: 5000
         running: true
         repeat: true
-        onTriggered: batteryFile.reload()
+        onTriggered: batteryCapacityFile.reload()
     }
 }
