@@ -27,12 +27,11 @@ PopupWindow {
     Rectangle {
         anchors.fill: parent
         radius: 45
+        color: "#1C1C1C"
         // color: "#000000"
-        // color: "#1C1C1C"
-        color: "#1e1e1e"
+        // color: "#1e1e1e"
+        // color:"Green"
         // color:"Blue"
-        // opacity: 0.98
-        opacity: 1
 
         // main Column
         ColumnLayout{

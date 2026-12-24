@@ -9,6 +9,8 @@ import Quickshell.Io
 Item {
     id: root
 
+
+
     property int volume: 0
 
     property string icon : volume >= 80 ? "../assets/icons/audio/audio-volume-high-symbolic.svg"
@@ -17,8 +19,10 @@ Item {
                          : "../assets/icons/audio/audio-volume-muted-symbolic.svg"
 
 
+
+    // get volume
     Process {
-        id: volumeProcess
+        id: getVolume
         command: [
             "sh", "-c",
             "wpctl get-volume @DEFAULT_AUDIO_SINK@ | awk '{printf \"%d\", $2 * 100}'"
@@ -31,20 +35,39 @@ Item {
         }
     }
 
-    Component.onCompleted: volumeProcess.running = true
 
-    
+
+    Component.onCompleted: getVolume.running = true
+
+
+
+///////////////////////////////////////////////////////////////////////////////////////////
+   function setVolume(value) {
+        setVolumeProc.command = [
+            "wpctl",
+            "set-volume",
+            "@DEFAULT_AUDIO_SINK@",
+            (value / 100).toString()
+        ]
+
+        setVolumeProc.running = true
+    } 
+    Process {
+        id:setVolumeProc
+    }
+///////////////////////////////////////////////////////////////////////////////////////////
+
 
     Timer {
         interval: 500
         running: true
         repeat: true
         triggeredOnStart: true
-        onTriggered: volumeProcess.running = true
+        onTriggered: getVolume.running = true
     }
 
-}
 
+}
 
 
 
@@ -86,4 +109,5 @@ Item {
 
 
 
+// wpctl set-volume @DEFAULT_AUDIO_SINK@ +2%
 
