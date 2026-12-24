@@ -35,13 +35,14 @@ assets/
 ```
 
 #### components/  
-reused components
+Components inside popups
 ```
 components/
 ├── IconButton.qml
 ├── QuickSettingButton.qml
 ├── README.md
-└── SettingSlider.qml
+├── SettingSlider.qml
+└── TopRow.qml
 ```
 
 #### modules/  
@@ -55,11 +56,10 @@ modules/
 └── Workspaces.qml
 ```
 ### popups/  
-for the QuickSetting popup  
+for the popups 
 ```
 popups/
-├── QuickSettings.qml
-└── TopRow.qml
+└── QuickSettings.qml
 ```
 ### sections/  
 collected `modules` for groups `left` `center` `right` 3 parts
