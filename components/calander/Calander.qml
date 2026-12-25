@@ -20,7 +20,9 @@ Item{
             Layout.fillHeight:true
             Layout.fillWidth:true
             implicitHeight:4
+            topRightRadius:50
             color:"red"
+            opacity:0.3
 
         }
 ////////// Day Of The Week

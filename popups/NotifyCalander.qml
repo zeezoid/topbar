@@ -37,6 +37,7 @@ PopupWindow {
         // color: Qt.rgba(0.1, 0.1, 0.1, 0.8) // tint glass
         // color: "#1C1C1C" // black general 
         color: "#33151515" // glass
+        // color:"#36363A" // gnome
 
         RowLayout {
             anchors.fill:parent
@@ -50,7 +51,8 @@ PopupWindow {
                 // implicitWidth:100
                 // color:"red"
                 // color: "#33151515" // glass
-                color: "#1C1C1C" // black general 
+                // color: "#1C1C1C" // black general 
+                color:"#36363A" // gnome
             }
             Rectangle{
                 Layout.fillHeight:true
@@ -61,7 +63,8 @@ PopupWindow {
                 implicitWidth:4
                 // color:"white"
                 // color: "#33151515" // glass
-                color: "#1C1C1C" // black general 
+                // color: "#1C1C1C" // black general 
+                color:"#36363A" // gnome
 
                 Calander{}
             }
