@@ -38,11 +38,16 @@ assets/
 Components inside popups
 ```
 components/
-├── IconButton.qml
-├── QuickSettingButton.qml
-├── README.md
-├── SettingSlider.qml
-└── TopRow.qml
+├── calander
+│   ├── Calander.qml
+│   └── Notification.qml
+├── quicksettings
+│   ├── IconButton.qml
+│   ├── QuickSettingButton.qml
+│   ├── README.md
+│   ├── SettingSlider.qml
+│   └── TopRow.qml
+└── README.md
 ```
 
 #### modules/  
