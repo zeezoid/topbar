@@ -1,6 +1,6 @@
 import "../sections"
 import "../services"
-import "../components"
+import "../components/quicksettings"
 import QtQuick
 import Quickshell
 import QtQuick.Layouts

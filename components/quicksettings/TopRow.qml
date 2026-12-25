@@ -1,5 +1,4 @@
-import "../components"
-import "../services"
+import "../../services"
 import QtQuick
 import Quickshell
 import Quickshell.Io
@@ -12,7 +11,7 @@ RowLayout {
     Layout.fillWidth: true // fill width
 
     IconButton {
-        icon: BatteryService.icon 
+        icon: "../"+BatteryService.icon 
         iconColor: "#dedddf"
         autoWidth:false
         customWidth: 75
@@ -24,18 +23,18 @@ RowLayout {
     Item {Layout.fillWidth: true} // fill the middle
 
     IconButton {
-        icon: "../assets/icons/toprow/screenshooter-symbolic.svg"
+        icon: "../../assets/icons/toprow/screenshooter-symbolic.svg"
         iconColor: "white"
         onClicked: console.log("Screenshot")
     }
 
     IconButton {
-        icon: "../assets/icons/toprow/emblem-system-symbolic.svg"
+        icon: "../../assets/icons/toprow/emblem-system-symbolic.svg"
         onClicked: console.log("Settings")
     }
 
     IconButton {
-        icon: "../assets/icons/toprow/system-shutdown-symbolic.svg"
+        icon: "../../assets/icons/toprow/system-shutdown-symbolic.svg"
         onClicked: console.log("Power")
     }
 }

@@ -1,5 +1,5 @@
-import "../components"
-import "../services"
+// import "../components/quicksettings"
+import "../../services"
 import QtQuick
 import Quickshell
 import QtQuick.Layouts
@@ -22,7 +22,7 @@ ColumnLayout{
             Image {
                 id: audio
                 anchors.fill: parent
-                source: AudioService.icon 
+                source: "../"+AudioService.icon 
                 visible: true
                 fillMode: Image.PreserveAspectFit
                 smooth: true

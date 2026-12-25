@@ -41,7 +41,7 @@ Rectangle{
 
                 Image{
                     anchors.centerIn:parent
-                    source:"../assets/icons/navigation/go-next-symbolic.svg"
+                    source:"../../assets/icons/navigation/go-next-symbolic.svg"
                     scale: 1.5
                 }
             }
