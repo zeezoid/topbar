@@ -19,32 +19,51 @@ Item{
         Rectangle{
             Layout.fillHeight:true
             Layout.fillWidth:true
-            implicitHeight:2
+            implicitHeight:4
             color:"red"
 
         }
+////////// Day Of The Week
+        DayOfWeekRow {
+            Layout.fillWidth: true
+            Layout.fillHeight:true
+            Layout.bottomMargin:0.5
+            implicitHeight:1
+
+            delegate: Text {
+                required property string shortName
+
+                text: shortName.charAt(0).toUpperCase() // single letter
+                color: "#AFAEAE"
+                font.pixelSize: 20
+
+                horizontalAlignment: Text.AlignHCenter
+                verticalAlignment: Text.AlignVCenter
+            }
+        }
 
 
-        ////////// days in month
+////////// Month Grid
         MonthGrid {
             Layout.fillHeight:true
             Layout.fillWidth:true
-            implicitHeight:5
+            implicitHeight:9
             id: calendar
-            // anchors.fill:parent
+
+            property date selectedDate: new Date()
 
             locale: Qt.locale()
+
             onClicked: (date) => {
-                console.log("Selected:", date)
+                selectedDate = date
             }
 
-
+            // set month and year values
             month: new Date().getMonth()
             year: new Date().getFullYear()
 
             delegate:Text{
                 required property var model
-
 
                 // text configuration
                 Text {
@@ -52,14 +71,10 @@ Item{
                     text: model.day
                         color: model.month === new Date().getMonth() ? "#DCDCDC"
                              : "#82807F"
-                             font.pixelSize:20
-                         }
-                     }
-                 }
-
-
+                        font.pixelSize:20
+                        font.weight: Font.Medium
+                    }
+                }
             }
-
-
-
-}
+        }
+    }
