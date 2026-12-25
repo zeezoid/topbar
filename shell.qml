@@ -20,8 +20,9 @@ ShellRoot {
         Rectangle { 
 
             radius: 18
-            opacity: 0.9
-            color: "#111111"
+            // opacity: 0.9
+            // color: "#111111"
+            color: "#1C1C1C" // black general 
             
             anchors {
                 fill: parent

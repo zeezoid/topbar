@@ -19,7 +19,7 @@ PopupWindow {
 
     anchor.margins {
         // right:10
-        top: 45
+        top: 47
     }
 
 
@@ -32,8 +32,8 @@ PopupWindow {
     Rectangle {
         anchors.fill: parent
         radius: 45
-        color: Qt.rgba(0.1, 0.1, 0.1, 0.8) // tint glass
-        // color: "#1C1C1C" // black general 
+        // color: Qt.rgba(0.1, 0.1, 0.1, 0.8) // tint glass
+        color: "#1C1C1C" // black general 
         // color: "#33151515" // glass
 
         // main Column
