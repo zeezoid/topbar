@@ -10,9 +10,11 @@ Rectangle{
     radius: 50
     // color: "red"
 
+        // inside layout
         RowLayout{
             anchors.fill:parent
             spacing:3
+            // status part of the pill
             Rectangle{
                 Layout.fillWidth:true
                 Layout.fillHeight:true
@@ -23,10 +25,37 @@ Rectangle{
                 topLeftRadius:50
                 bottomLeftRadius:50
 
-                // Text{
-                //     anchors.centerIn:parent
-                //     text:"lol"
-                // }
+                Text{
+                    anchors.centerIn:parent
+                    text:"lol"
+                }
+
+                // status part of the pill inside layout
+                RowLayout {
+                    anchors.fill:parent
+                    spacing:0
+                    // icon
+                    Rectangle{
+                        Layout.fillHeight:true
+                        Layout.fillWidth:true
+                        color:"green"
+                    }
+                    ColumnLayout{
+                        spacing:0
+                        // name
+                        Rectangle{
+                            Layout.fillHeight:true
+                            Layout.fillWidth:true
+                            color:"yellow"
+                        }
+                        // status
+                        Rectangle{
+                            Layout.fillHeight:true
+                            Layout.fillWidth:true
+                            color:"pink"
+                        }
+                    }
+                }
             }
 
             Rectangle{
