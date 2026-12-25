@@ -1,34 +1,51 @@
 import QtQuick
 import Quickshell
 import QtQuick.Layouts
+import QtQuick.Effects
 
-Rectangle{
+Item {
+    id: root
+
     Layout.fillWidth: true
-    Layout.preferredHeight: 70
+    implicitHeight: 70
 
-    color: "#67A2EA"
-    radius: 50
-    // color: "red"
+    // Background pill
+    Rectangle {
+        id: pill
+        anchors.fill: parent
 
-        // inside layout
-        RowLayout{
-            anchors.fill:parent
-            spacing:3
-            // status part of the pill
+        color: "#67A2EA"
+        radius: 50
+    }
+
+    // Pill content
+    Item {
+        id: pillContent
+        anchors.fill: pill
+
+        visible: false
+        layer.enabled: true
+
+        RowLayout {
+            anchors.fill: parent
+            spacing: 1
+
+        ///////// status part of the pill
             Rectangle{
                 Layout.fillWidth:true
                 Layout.fillHeight:true
-                Layout.preferredWidth: 16
+                // Layout.preferredWidth: 16
+                implicitWidth:7
 
                 color: "#3584E4"
                 // color: "transparent"
                 topLeftRadius:50
                 bottomLeftRadius:50
 
-                Text{
-                    anchors.centerIn:parent
-                    text:"lol"
-                }
+                // Text{
+                //     anchors.centerIn:parent
+                //     text:"lol"
+                // }
 
                 // status part of the pill inside layout
                 RowLayout {
@@ -38,30 +55,42 @@ Rectangle{
                     Rectangle{
                         Layout.fillHeight:true
                         Layout.fillWidth:true
+                        implicitWidth:2
+                        opacity:0.5
                         color:"green"
                     }
                     ColumnLayout{
                         spacing:0
+                        implicitWidth:4
                         // name
                         Rectangle{
                             Layout.fillHeight:true
                             Layout.fillWidth:true
+                            implicitWidth:5
                             color:"yellow"
+                            opacity:0.5
                         }
                         // status
                         Rectangle{
                             Layout.fillHeight:true
                             Layout.fillWidth:true
+                            implicitWidth:4
                             color:"pink"
+                            opacity:0.5
                         }
                     }
                 }
             }
 
+
+//////////////////////////////////////////////////////////////
+       ///////////// go next part of the pill
             Rectangle{
                 Layout.fillWidth:true
                 Layout.fillHeight:true
-                Layout.preferredWidth: 8
+                // Layout.preferredWidth: 8
+                implicitWidth:2
+
 
                 color: "#5396E8"
                 // color: "transparent"
@@ -74,6 +103,31 @@ Rectangle{
                     scale: 1.5
                 }
             }
-        }
-}
 
+
+
+//////////////////////////////////////////////////////////////
+        }
+    }
+
+    // Dedicated mask
+    Rectangle {
+        id: pillMask
+        anchors.fill: pill
+
+        radius: pill.radius
+        color: "white"
+
+        visible: false
+        layer.enabled: true
+    }
+
+    // Masked output
+    MultiEffect {
+        anchors.fill: pill
+
+        source: pillContent
+        maskSource: pillMask
+        maskEnabled: true
+    }
+}
