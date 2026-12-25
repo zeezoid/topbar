@@ -4,6 +4,7 @@ import "../components"
 import QtQuick
 import Quickshell
 import QtQuick.Layouts
+import QtQuick.Controls
 
 
 
@@ -69,6 +70,37 @@ PopupWindow {
                 // color:"white"
                 // color: "#33151515" // glass
                 color: "#1C1C1C" // black general 
+
+
+                MonthGrid {
+                    id: calendar
+                    anchors.fill:parent
+
+                    month: new Date().getMonth()
+                    year: new Date().getFullYear()
+
+                    locale: Qt.locale()
+
+                    onClicked: (date) => {
+                        console.log("Selected:", date)
+                    }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                }
+
+                
             }
         }
     }
