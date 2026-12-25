@@ -7,7 +7,7 @@ Item {
     id: root
 
     Layout.fillWidth: true
-    implicitHeight: 70
+    implicitHeight: 60
 
     // Background pill
     Rectangle {
@@ -55,9 +55,20 @@ Item {
                     Rectangle{
                         Layout.fillHeight:true
                         Layout.fillWidth:true
-                        implicitWidth:2
-                        opacity:0.5
-                        color:"green"
+                        implicitWidth:3
+                        // opacity:0.5
+                        // color:"green"
+                        color:"transparent"
+
+                        // image svg
+                        Image {
+                            anchors.centerIn:parent
+                            source: "../../assets/icons/network/network-wireless-signal-excellent-symbolic.svg"
+                            width: 25
+                            height: 25
+                            visible:true
+                        }
+
                     }
                     ColumnLayout{
                         spacing:0
@@ -66,17 +77,37 @@ Item {
                         Rectangle{
                             Layout.fillHeight:true
                             Layout.fillWidth:true
-                            implicitWidth:5
-                            color:"yellow"
-                            opacity:0.5
+                            implicitWidth:6
+                            // color:"yellow"
+                            color:"transparent"
+                            // opacity:0.5
+
+                            // tag
+                            Text{
+                                anchors.left:parent.left
+                                anchors.bottom:parent.bottom
+                                text:"Wi-Fi"
+                                color:"white"
+                                font.pixelSize:22
+                            }
                         }
                         // status
                         Rectangle{
                             Layout.fillHeight:true
                             Layout.fillWidth:true
-                            implicitWidth:4
-                            color:"pink"
-                            opacity:0.5
+                            implicitWidth:5
+                            // color:"pink"
+                            // opacity:0.5
+                            color:"transparent"
+
+                            // name of it
+                            Text{
+                                anchors.left:parent.left
+                                anchors.top:parent.top
+                                text:"Home 004"
+                                color:"white"
+                                font.pixelSize:15
+                            }
                         }
                     }
                 }
