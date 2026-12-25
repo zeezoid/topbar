@@ -45,7 +45,7 @@ Rectangle {
     }
 
     // QuickSettings popup
-    Calender {
+    NotifyCalander {
         id: calender
         anchorItem: dateTimeButton
         visible: dateTimeButton.isSelected 
