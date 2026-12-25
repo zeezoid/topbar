@@ -7,7 +7,8 @@ Item{
     id: root
     property string state: batteryStateFile.text().trim()
     // icon state
-    property string icon_state: capacity === 100 && state === "Full" ? "-charged"
+    // property string icon_state: capacity === 100 && state === "Full" ? "-charged"
+    property string icon_state: capacity === 100 ? "-charged"
                               : capacity >= 90 && state === "Charging" ? "-charged"
                               : state === "Charging" ? "-charging"
                               : state === "Not charging" ? "-plugged-in"
