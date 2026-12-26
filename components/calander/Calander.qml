@@ -23,7 +23,7 @@ Item{
             Rectangle{
                 Layout.fillHeight:true
                 Layout.fillWidth:true
-                Layout.leftMargin:10
+                // Layout.leftMargin:10
 
                 implicitHeight:3
                 topRightRadius:50
@@ -65,11 +65,18 @@ Item{
                 Layout.fillHeight:true
                 Layout.leftMargin:1
                 Layout.rightMargin:1
+                Layout.bottomMargin:1
                 
                 implicitHeight:1
                 spacing:0
+
+                // previous month button
+                Image{
+                    Layout.leftMargin:10
+                    source: "../../assets/icons/navigation/go-previous-symbolic.svg"
+                }
                 
-                Item{Layout.fillWidth:true}
+                Item{Layout.fillWidth:true} // fil space
 
                 Text {
                     text:CalanderService.currentMonth
@@ -77,7 +84,13 @@ Item{
                     color:"white"
                 }
 
-                Item{Layout.fillWidth:true}
+                Item{Layout.fillWidth:true} // fil space
+                
+                // next month button
+                Image{
+                    Layout.rightMargin:10
+                    source: "../../assets/icons/navigation/go-next-symbolic.svg"
+                }
 
             }
 
@@ -86,6 +99,7 @@ Item{
                 Layout.fillWidth: true
                 Layout.fillHeight:true
                 Layout.bottomMargin:0.5
+                Layout.rightMargin:0
                 implicitHeight:1    // ratio
 
                 delegate: Text {
@@ -116,22 +130,25 @@ Item{
                     selectedDate = date
                 }
 
-                delegate:Text{
+                delegate: Item{
+                    implicitWidth:50
+                    implicitHeight:40
+
                     required property var model
                     // text configuration
                     Text {
                         anchors.centerIn: parent
-                        text: model.day
-                            // color: model.month === new Date().getMonth() ? "#DCDCDC"
-                            color: model.month === CalanderService.currentMonthNum ? "white"
-                                 : "#82807F"
-                            font.pixelSize:20
-                            font.weight: Font.Medium
-                        }
+                        // text: model.day
+                        text: String(model.day).padStart(2, '0')
+                        color: model.month === CalanderService.currentMonthNum ? "white"
+                             : "#82807F"
+                        font.pixelSize:20
+                        font.weight: Font.Medium
                     }
                 }
             }
         }
     }
+}
 
 
