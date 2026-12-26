@@ -14,6 +14,8 @@ Project structure
 │       ├── network
 │       └── toprow
 ├── components
+│   ├── calander
+│   └── quicksettings
 ├── modules
 ├── notes
 ├── popups
@@ -35,7 +37,7 @@ assets/
 ```
 
 #### components/  
-Components inside popups
+Components inside the twp popups
 ```
 components/
 ├── calander
@@ -81,6 +83,7 @@ services/
 ├── AudioService.qml
 ├── BatteryService.qml
 ├── BrightnessService.qml
+├── CalanderService.qml
 ├── ClockService.qml
 ├── NetworkService.qml
 ├── qmldir
