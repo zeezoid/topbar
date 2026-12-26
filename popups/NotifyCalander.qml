@@ -4,7 +4,7 @@ import "../components/calander"
 import QtQuick
 import Quickshell
 import QtQuick.Layouts
-import QtQuick.Controls
+// import QtQuick.Controls
 
 
 PopupWindow {
@@ -26,14 +26,18 @@ PopupWindow {
     color: "transparent"
     // color: "red" // for testing
  
-    // visible rectangle
+
+///////// visible popup rectangle
     Rectangle {
         anchors.fill:parent
         radius:50
-        
+
         color: "#33151515" // glass
         // color:"#36363A" // gnome
 
+
+
+///////// main two vertical side panels
         RowLayout {
             anchors.fill:parent
             spacing:2

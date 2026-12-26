@@ -15,8 +15,6 @@ Item{
         anchors.margins:20
         color:"transparent"
 
-
-
         ColumnLayout{ 
             spacing:0
             anchors.fill:parent
@@ -125,7 +123,7 @@ Item{
                         anchors.centerIn: parent
                         text: model.day
                             // color: model.month === new Date().getMonth() ? "#DCDCDC"
-                            color: model.month === CalanderService.currentMonthNum ? "#DCDCDC"
+                            color: model.month === CalanderService.currentMonthNum ? "white"
                                  : "#82807F"
                             font.pixelSize:20
                             font.weight: Font.Medium
@@ -133,16 +131,7 @@ Item{
                     }
                 }
             }
-
-
-
-
-
+        }
     }
 
 
-
-
-
-
-    }
