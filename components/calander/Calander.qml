@@ -1,9 +1,9 @@
 import "../../services"
 // import "../../components/quicksettings"
 import QtQuick
-// import Quickshell
 import QtQuick.Layouts
 import QtQuick.Controls
+// import Quickshell
 
 Item{
     anchors.fill:parent
@@ -15,20 +15,6 @@ Item{
         anchors.fill:parent
 
 ////////// Currrent Day Preview
-        
-            // ColumnLayout{
-            //     Layout.fillWidth:true
-            //     Layout.fillHeight:true
-            //     implicitHeight:3
-            //
-            //     Text {
-            //         text:CalanderService.currentDayName
-            //     }
-            //     Text {
-            //         text:CalanderService.currentFullDay
-            //     }
-            // }
-
         Rectangle{
             Layout.fillHeight:true
             Layout.fillWidth:true
@@ -125,18 +111,14 @@ Item{
                 selectedDate = date
             }
 
-            // set month and year values
-            month: new Date().getMonth()
-            year: new Date().getFullYear()
-
             delegate:Text{
                 required property var model
-
                 // text configuration
                 Text {
                     anchors.centerIn: parent
                     text: model.day
-                        color: model.month === new Date().getMonth() ? "#DCDCDC"
+                        // color: model.month === new Date().getMonth() ? "#DCDCDC"
+                        color: model.month === CalanderService.currentMonthNum ? "#DCDCDC"
                              : "#82807F"
                         font.pixelSize:20
                         font.weight: Font.Medium

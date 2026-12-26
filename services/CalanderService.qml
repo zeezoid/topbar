@@ -11,4 +11,6 @@ Item {
     property string currentDayName: new Date().toLocaleString(Qt.locale(), "dddd")            // day name
     property string currentFullDay: new Date().toLocaleDateString(Qt.locale(), "MMMM d yyyy") // for day preview
 
+    property int currentMonthNum : new Date().getMonth()   // current month value (0-11)
+
 }
