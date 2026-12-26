@@ -1,16 +1,16 @@
 // import "../components/quicksettings"
 import "../../services"
 import QtQuick
-import Quickshell
 import QtQuick.Layouts
 import QtQuick.Controls
+// import Quickshell
 
 
 // implying audio and beightness sliders 
 ColumnLayout{
     spacing:12
     
-    // audio
+//////// audio
     RowLayout{
         // audio icon
         Rectangle{
@@ -59,7 +59,7 @@ ColumnLayout{
     }
 
 
-    // brightness
+/////// brightness
     RowLayout{
         // brightness icon
         Rectangle{

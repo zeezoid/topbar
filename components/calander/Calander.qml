@@ -1,8 +1,7 @@
-import "../../sections"
-import "../../services"
-import "../../components/quicksettings"
+// import "../../services"
+// import "../../components/quicksettings"
 import QtQuick
-import Quickshell
+// import Quickshell
 import QtQuick.Layouts
 import QtQuick.Controls
 
@@ -11,7 +10,7 @@ Item{
     Layout.rightMargin:5
     Layout.leftMargin:5
 
-    ColumnLayout{
+    ColumnLayout{ 
         spacing:0
         anchors.fill:parent
 
@@ -30,7 +29,7 @@ Item{
             Layout.fillWidth: true
             Layout.fillHeight:true
             Layout.bottomMargin:0.5
-            implicitHeight:1
+            implicitHeight:1    // ratio
 
             delegate: Text {
                 required property string shortName
@@ -49,7 +48,7 @@ Item{
         MonthGrid {
             Layout.fillHeight:true
             Layout.fillWidth:true
-            implicitHeight:9
+            implicitHeight:9 // ratio
             id: calendar
 
             property date selectedDate: new Date()

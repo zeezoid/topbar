@@ -1,10 +1,10 @@
-import "../sections"
-import "../services"
+// import "../sections"
+// import "../services"
 import "../components/calander"
 import QtQuick
 import Quickshell
 import QtQuick.Layouts
-import QtQuick.Controls
+// import QtQuick.Controls
 
 
 

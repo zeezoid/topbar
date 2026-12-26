@@ -1,8 +1,8 @@
 import "../../services"
 import QtQuick
-import Quickshell
-import Quickshell.Io
 import QtQuick.Layouts
+// import Quickshell
+// import Quickshell.Io
 
 
 

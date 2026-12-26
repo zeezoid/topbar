@@ -1,7 +1,7 @@
 import "../modules"
 import "../popups"
 import QtQuick
-import QtQuick.Layouts
+// import QtQuick.Layouts
 // import Quickshell
 
 
@@ -19,7 +19,7 @@ Rectangle {
     HoverHandler {
         id: hoverHandler
         onHoveredChanged: {
-            console.log("Date Time Hover:", hovered)
+            console.log("Center Hover:", hovered)
             }
         }
     Behavior on color {

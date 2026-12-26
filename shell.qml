@@ -1,9 +1,9 @@
-import "modules"
+// import "modules"
+// import "popups"
 import "sections"
-import "popups"
 import Quickshell
 import QtQuick
-import QtQuick.Layouts
+// import QtQuick.Layouts
 
 ShellRoot {
     property bool controlsOpen: false

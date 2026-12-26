@@ -1,4 +1,4 @@
-import "../sections"
+// import "../sections"
 import "../services"
 import "../components/quicksettings"
 import QtQuick
