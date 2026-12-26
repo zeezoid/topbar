@@ -1,4 +1,4 @@
-// import "../../services"
+import "../../services"
 // import "../../components/quicksettings"
 import QtQuick
 // import Quickshell
@@ -14,19 +14,54 @@ Item{
         spacing:0
         anchors.fill:parent
 
+////////// Currrent Day Preview
+        
+            // ColumnLayout{
+            //     Layout.fillWidth:true
+            //     Layout.fillHeight:true
+            //     implicitHeight:3
+            //
+            //     Text {
+            //         text:CalanderService.currentDayName
+            //     }
+            //     Text {
+            //         text:CalanderService.currentFullDay
+            //     }
+            // }
 
         Rectangle{
             Layout.fillHeight:true
             Layout.fillWidth:true
+            Layout.leftMargin:10
+
             implicitHeight:3
             topRightRadius:50
-            color:"red"
-            opacity:1
+            id:previewRectangle
 
-            Text {
-                // text:new Date().toLocaleString(Qt.locale(), "MMMM")
-                // text:new Date().toLocaleString(Qt.locale(), "dddd")
-                // text:new Date().toLocaleString(Qt.locale(), "yyyy")
+            // color:"red"
+            color:"transparent"
+
+            ColumnLayout{
+                spacing:0
+                // anchors.centerIn:parent
+                anchors.verticalCenter:previewRectangle.verticalCenter
+
+                Layout.fillWidth:true
+                Layout.fillHeight:true
+
+
+                implicitHeight:3
+
+                Text {
+                    text:CalanderService.currentDayName
+                    font.pixelSize:22
+                    color:"#AFAEAD"
+                }
+                Text {
+                    text:CalanderService.currentFullDay
+                    font.pixelSize:30
+                    color:"#E3E3E3"
+                }
             }
         }
 
@@ -46,8 +81,7 @@ Item{
             Item{Layout.fillWidth:true}
 
             Text {
-                // text:new Date().getFullYear()
-                text:new Date().toLocaleString(Qt.locale(), "MMMM")
+                text:CalanderService.currentMonth
                 font.pixelSize:20
                 color:"white"
             }
@@ -56,7 +90,7 @@ Item{
 
         }
 
-////////// Day Of The Week
+////////// Day Names 
         DayOfWeekRow {
             Layout.fillWidth: true
             Layout.fillHeight:true
@@ -79,6 +113,7 @@ Item{
         MonthGrid {
             Layout.fillHeight:true
             Layout.fillWidth:true
+
             implicitHeight:9 // ratio
             id: calendar
 
