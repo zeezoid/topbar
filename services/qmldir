@@ -1,3 +1,4 @@
 singleton AudioService 1.0 AudioService.qml
 singleton BatteryService 1.0 BatteryService.qml
 singleton BrightnessService 1.0 BrightnessService.qml
+singleton CalanderService 1.0 CalanderService.qml

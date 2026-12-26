@@ -18,12 +18,44 @@ Item{
         Rectangle{
             Layout.fillHeight:true
             Layout.fillWidth:true
-            implicitHeight:4
+            implicitHeight:3
             topRightRadius:50
             color:"red"
-            opacity:0.3
+            opacity:1
+
+            Text {
+                // text:new Date().toLocaleString(Qt.locale(), "MMMM")
+                // text:new Date().toLocaleString(Qt.locale(), "dddd")
+                // text:new Date().toLocaleString(Qt.locale(), "yyyy")
+            }
+        }
+
+
+
+
+////////  Month name Column
+        RowLayout {
+            Layout.fillWidth:true
+            Layout.fillHeight:true
+            Layout.leftMargin:1
+            Layout.rightMargin:1
+            
+            implicitHeight:1
+            spacing:0
+            
+            Item{Layout.fillWidth:true}
+
+            Text {
+                // text:new Date().getFullYear()
+                text:new Date().toLocaleString(Qt.locale(), "MMMM")
+                font.pixelSize:20
+                color:"white"
+            }
+
+            Item{Layout.fillWidth:true}
 
         }
+
 ////////// Day Of The Week
         DayOfWeekRow {
             Layout.fillWidth: true
@@ -42,7 +74,6 @@ Item{
                 verticalAlignment: Text.AlignVCenter
             }
         }
-
 
 ////////// Month Grid
         MonthGrid {
