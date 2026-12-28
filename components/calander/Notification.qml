@@ -34,7 +34,7 @@ Item{
             color:"Red"
         }
         Text {
-            text:CalanderService.currentYear
+            text: PopupService.isPopped
             font.pixelSize:22
             color:"Red"
         }

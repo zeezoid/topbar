@@ -32,8 +32,9 @@ PopupWindow {
         anchors.fill:parent
         radius:50
 
-        color: "#33151515" // glass
+        // color: "#33151515" // glass
         // color:"#36363A" // gnome
+        color:"#49494C" 
 
 
 
