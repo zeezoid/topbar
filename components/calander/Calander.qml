@@ -138,7 +138,6 @@ Item{
                     // text configuration
                     Text {
                         anchors.centerIn: parent
-                        // text: model.day
                         text: String(model.day).padStart(2, '0')
                         color: model.month === CalanderService.currentMonthNum ? "white"
                              : "#82807F"
