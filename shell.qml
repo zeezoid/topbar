@@ -10,9 +10,10 @@ ShellRoot {
 
     PanelWindow {
     // Window {
-        implicitHeight: 50
-        color: "transparent"
+        // implicitHeight: 50
         // color: "red"
+        implicitHeight: 40
+        color: "transparent"
         anchors {top: true; left: true; right: true}
 
         
@@ -29,7 +30,8 @@ ShellRoot {
                 leftMargin: 12
                 rightMargin: 12
                 topMargin: 5
-                bottomMargin: 5
+                // bottomMargin: 5
+                bottomMargin: 0 // just kept the gap that hyprland gives
             }
 
             Item {
@@ -44,7 +46,6 @@ ShellRoot {
                 }
 
                 // sections
-
                 Left {
                     anchors.left: parent.left
                     anchors.verticalCenter: parent.verticalCenter

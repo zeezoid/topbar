@@ -73,41 +73,4 @@ PopupWindow {
 
 
 
-
-/////////////////////////////////////////////////////////////////////////
-// debugging text ///////////////////////////////////////////////////////
-    Rectangle{
-        anchors.fill:parent
-        color:"transparent"
-        ColumnLayout{
-            anchors {
-                left:parent.left
-                bottom:parent.bottom
-            }
-            Text{
-                text: BatteryService.state === "Discharging" ? "b:Dis"
-                    : BatteryService.state === "Charging" ? "b:Char"
-                    : "battery:"+BatteryService.state
-                color:"red"
-                font.pixelSize:22
-            }
-            Text{
-                text:"audio:"+AudioService.volume
-                color:"red"
-                font.pixelSize:22
-            }
-            Text{
-                text:"brightness:"+BrightnessService.brightness
-                color:"red"
-                font.pixelSize:22
-            }
-        }
-    }
-
-/////////////////////////////////////////////////////////////////////////
-
-
-
-
-
 }

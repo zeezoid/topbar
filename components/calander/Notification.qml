@@ -1,53 +1,40 @@
-import "../../services"
 // import "../../components/quicksettings"
+import "../../services"
 import QtQuick
 import QtQuick.Layouts
-import QtQuick.Controls
+// import QtQuick.Controls
 // import Quickshell
 
 
 Item{
     anchors.fill:parent
-    ColumnLayout {
+
+
+/////////////////////////////////////////////////////////////////////////
+// debugging text ///////////////////////////////////////////////////////
+
+    ColumnLayout{
         anchors.centerIn:parent
-
-
-
-        Text {
-            text:CalanderService.currentYear
+        Text{
+            text: BatteryService.state === "Discharging" ? "b:Dis"
+                : BatteryService.state === "Charging" ? "b:Char"
+                : "battery : "+BatteryService.state
+            color:"red"
             font.pixelSize:22
-            color:"Red"
         }
-        Text {
-            text:CalanderService.currentYear
+        Text{
+            text:"audio : "+AudioService.volume
+            color:"red"
             font.pixelSize:22
-            color:"Red"
         }
-        Text {
-            text:CalanderService.currentYear
+        Text{
+            text:"brightness : "+BrightnessService.brightness
+            color:"red"
             font.pixelSize:22
-            color:"Red"
-        }
-        Text {
-            text:CalanderService.currentYear
-            font.pixelSize:22
-            color:"Red"
-        }
-        Text {
-            text: PopupService.isPopped
-            font.pixelSize:22
-            color:"Red"
         }
 
+/////////////////////////////////////////////////////////////////////////
 
 
-
-
-
-
-
-
-
-    }
-
+}
 }

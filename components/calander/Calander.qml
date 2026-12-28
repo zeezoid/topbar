@@ -49,12 +49,14 @@ Item{
                     Text {
                         text:CalanderService.currentDayName
                         font.pixelSize:22
-                        color:"#AFAEAD"
+                        // color:"#AFAEAD"
+                        color:"#98989A"
                     }
                     Text {
                         text:CalanderService.currentFullDay
                         font.pixelSize:30
-                        color:"#E3E3E3"
+                        // color:"#E3E3E3"
+                        color:"#98989A"
                     }
                 }
             }
@@ -146,7 +148,7 @@ Item{
                             height: 36
                             radius: 18
 
-                            color: model.today ? "#3498DB" : "transparent"
+                            color: model.today ? "#3584E4" : "transparent"
 
                         }
 
