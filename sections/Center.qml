@@ -9,7 +9,7 @@ Rectangle {
     id: dateTimeButton
     radius: 18
     implicitWidth: row.implicitWidth + 22
-    implicitHeight: row.implicitHeight + 8
+    implicitHeight: row.implicitHeight + 5 // hover effect to stay within the topbar
     property bool isSelected: false
 
     color: (hoverHandler.hovered || isSelected)
