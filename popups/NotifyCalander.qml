@@ -48,6 +48,8 @@ PopupWindow {
                 bottomLeftRadius:50
                 implicitWidth:5
                 color:"#36363A" // gnome
+
+                Notification{}
             }
             Rectangle{
                 Layout.fillHeight:true

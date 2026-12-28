@@ -34,8 +34,11 @@ Item{
 
                 ColumnLayout{
                     spacing:0
+                    anchors.bottomMargin:10
                     // anchors.centerIn:parent
-                    anchors.verticalCenter:previewRectangle.verticalCenter
+                    // anchors.verticalCenter:previewRectangle.verticalCenter
+                    // anchors.horizontalCenter:parent
+                    // anchors.bottom:parent
 
                     Layout.fillWidth:true
                     Layout.fillHeight:true
@@ -130,24 +133,38 @@ Item{
                     selectedDate = date
                 }
 
-                delegate: Item{
-                    implicitWidth:50
-                    implicitHeight:40
+
+                delegate: Item {
+                    implicitWidth: 50
+                    implicitHeight: 40
 
                     required property var model
-                    // text configuration
-                    Text {
-                        anchors.centerIn: parent
-                        text: String(model.day).padStart(2, '0')
-                        color: model.month === CalanderService.currentMonthNum ? "white"
-                             : "#82807F"
-                        font.pixelSize:20
-                        font.weight: Font.Medium
+
+                        Rectangle {
+                            anchors.centerIn: parent
+                            width: 36
+                            height: 36
+                            radius: 18
+
+                            color: model.today ? "#3498DB" : "transparent"
+
+                        }
+
+                        Text {
+                            anchors.centerIn: parent
+
+                            text: String(model.day).padStart(2, '0')
+
+                            color: model.month === CalanderService.currentMonthNum
+                                   ? "white" : "#82807F"
+
+                            font.pixelSize: 20
+                            font.weight: Font.Medium
+                        }
                     }
                 }
             }
         }
     }
-}
 
 
