@@ -17,7 +17,20 @@ PopupWindow {
     implicitWidth: 480
     implicitHeight: 430
 
-    grabFocus: true
+    grabFocus: true // doesnt remove click/hover effect tho
+
+
+
+////////////////////////////////////////////////////////////////////////////////////////////// 
+    onVisibleChanged: {
+        if (!visible) {
+            // Reset any hover states associated with the popup
+            rightSettingsButton.isSelected = !rightSettingsButton.isSelected    // set the isSelected to false (in Right)
+        }
+    }
+////////////////////////////////////////////////////////////////////////////////////////////// 
+
+
 
     anchor.margins {
         // right:10

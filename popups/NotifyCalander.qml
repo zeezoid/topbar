@@ -1,5 +1,6 @@
 // import "../sections"
 // import "../services"
+import "popups"
 import "../components/calander"
 import QtQuick
 import Quickshell
@@ -18,6 +19,18 @@ PopupWindow {
     // invisible rectangle
     implicitWidth: 800
     implicitHeight: 500
+
+    grabFocus: true // doesnt remove click/hover effect tho
+    
+////////////////////////////////////////////////////////////////////////////////////////////// 
+    onVisibleChanged: {
+        if (!visible) {
+            // Reset any hover states associated with the popup
+            dateTimeButton.isSelected = !dateTimeButton.isSelected    // set the isSelected to false (in Center)
+        }
+    }
+////////////////////////////////////////////////////////////////////////////////////////////// 
+
 
     anchor.margins {
         top: 50
