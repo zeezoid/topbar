@@ -2,12 +2,24 @@
 import "../../services"
 import QtQuick
 import QtQuick.Layouts
+import Quickshell.Hyprland
 // import QtQuick.Controls
 // import Quickshell
 
 
 Item{
     anchors.fill:parent
+
+
+
+
+
+
+
+
+
+
+
 
 
 /////////////////////////////////////////////////////////////////////////
@@ -31,6 +43,9 @@ Item{
             text:"brightness : "+BrightnessService.brightness
             color:"red"
             font.pixelSize:22
+        }
+        Text {
+            text: Hyprland.focusedWorkspace?.id ?? -1
         }
 
 /////////////////////////////////////////////////////////////////////////

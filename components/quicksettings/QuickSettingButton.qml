@@ -6,6 +6,14 @@ import QtQuick.Effects
 Item {
     id: root
 
+
+    // assigning variables
+    property string icon : ""
+    property string onClick : ""
+    property bool filled : false
+
+
+
     Layout.fillWidth: true
     implicitHeight: 60
 
