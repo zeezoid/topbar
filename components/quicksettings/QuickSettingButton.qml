@@ -7,9 +7,11 @@ Item {
     id: root
 
 
+
     // assigning variables
     property string icon : ""
     property string onClick : ""
+    property string pillColor : "#3584E4"
     property bool filled : false
 
 
@@ -17,7 +19,7 @@ Item {
     Layout.fillWidth: true
     implicitHeight: 60
 
-    // Background pill
+////////////// Background pill//////////////////////
     Rectangle {
         id: pill
         anchors.fill: parent
@@ -26,7 +28,7 @@ Item {
         radius: 50
     }
 
-    // Pill content
+///////////////// Pill content  ///////////////////
     Item {
         id: pillContent
         anchors.fill: pill
@@ -45,7 +47,8 @@ Item {
                 // Layout.preferredWidth: 16
                 implicitWidth:7
 
-                color: "#3584E4"
+                // color: "#3584E4"
+                color: pillColor
                 // color: "transparent"
                 topLeftRadius:50
                 bottomLeftRadius:50

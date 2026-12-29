@@ -45,7 +45,14 @@ Item{
             font.pixelSize:22
         }
         Text {
-            text: Hyprland.focusedWorkspace?.id ?? -1
+            text:"AW : " + WorkspaceService.activeWorkspace
+            color:"red"
+            font.pixelSize:22
+        }
+        Text {
+            text:"WC : " + WorkspaceService.workspaceCount
+            color:"red"
+            font.pixelSize:22
         }
 
 /////////////////////////////////////////////////////////////////////////
