@@ -12,11 +12,12 @@ Row {
             height: 12
             radius: 10
 
-            color: index === WorkspaceService.activeWorkspace - 1 ? "#ffffff" : "#666666"
+            color: ( index + 1) === WorkspaceService.activeWorkspace
+                   ? "#ffffff"
+                   : "#666666"
         }
     }
 }
-
 
 
 
