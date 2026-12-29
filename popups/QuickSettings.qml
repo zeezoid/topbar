@@ -17,6 +17,8 @@ PopupWindow {
     implicitWidth: 480
     implicitHeight: 430
 
+    grabFocus: true
+
     anchor.margins {
         // right:10
         top: 47
