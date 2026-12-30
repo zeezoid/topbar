@@ -96,6 +96,7 @@ PopupWindow {
                     name: "Airplane Mode"
                     details: "Disabled"
                     isActive: false
+                    noDetails:true
                     nextButton: false
                 }
 
@@ -104,6 +105,7 @@ PopupWindow {
                     name: "Night Light"
                     details: "Enabled"
                     isActive: true
+                    noDetails:true
                     nextButton: false
                 }
             }
@@ -114,9 +116,10 @@ PopupWindow {
 
                 QuickSettingButton {
                     icon: "../../assets/icons/test/preview.svg"
-                    name: "Dark Mode"
+                    name: "Dark Style"
                     details: "System appearance"
-                    isActive: true
+                    isActive: false
+                    noDetails:true
                     nextButton: false
                 }
 

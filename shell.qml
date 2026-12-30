@@ -3,6 +3,7 @@
 import "sections"
 import Quickshell
 import QtQuick
+// import Quickshell.Wayland // for Overlay
 // import QtQuick.Layouts
 
 ShellRoot {
@@ -16,7 +17,10 @@ ShellRoot {
         color: "transparent"
         anchors {top: true; left: true; right: true}
 
-        
+        // for overlay instead
+        // exclusiveZone: 0
+        // WlrLayershell.layer: WlrLayer.Overlay
+
         // visible bar
         Rectangle { 
 
