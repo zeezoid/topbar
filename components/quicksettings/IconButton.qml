@@ -70,12 +70,12 @@ Rectangle {
                 smooth: true
             }
 
-            ColorOverlay {
-                anchors.fill: svgSource
-                source: svgSource
-                color: root.iconColor
-                visible: root.isSvg
-            }
+            // ColorOverlay {
+            //     anchors.fill: svgSource
+            //     source: svgSource
+            //     color: root.iconColor
+            //     visible: root.isSvg
+            // }
 
             // Nerd Font icon
             Text {
