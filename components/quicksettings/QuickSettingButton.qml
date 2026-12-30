@@ -16,6 +16,7 @@ Item {
     property string pillColor : "#3584E4"  // color of the pill when isActive 
     property bool isActive : true  // button state on-off (effects color)
     property bool nextButton : true  // visibility of the nextButton
+    property bool noDetails : false  // visibility of the details
 
 
 
@@ -95,7 +96,11 @@ Item {
 
                             Text{
                                 anchors.left:parent.left
-                                anchors.bottom:parent.bottom
+                                anchors.bottom: !noDetails ? parent.bottom
+                                              : undefined
+
+                                anchors.verticalCenter: noDetails ? parent.verticalCenter
+                                                      : undefined
                                 text: name
                                 color:"white"
                                 font.pixelSize:20
@@ -109,6 +114,7 @@ Item {
                             Layout.fillWidth:true
                             implicitWidth:5
                             color:"transparent"
+                            visible: !noDetails
                             // color:"pink"
 
                             Text{
