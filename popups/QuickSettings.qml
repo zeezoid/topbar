@@ -71,9 +71,10 @@ PopupWindow {
                 spacing: 8
 
                 QuickSettingButton {
-                    icon: "../../assets/icons/test/preview.svg"
+                    icon: "../../assets/icons/network/network-wireless-signal-excellent-symbolic.svg"
                     name: "Wi-Fi"
-                    details: "Home router 01"
+                    // details: "Home router 01"
+                    details: "this detail is too long to fit"
                     isActive: true
                     nextButton: true
                 }

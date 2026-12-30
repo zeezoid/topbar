@@ -102,6 +102,7 @@ Item {
                                 anchors.verticalCenter: noDetails ? parent.verticalCenter
                                                       : undefined
                                 text: name
+
                                 color:"white"
                                 font.pixelSize:20
                                 font.bold:true
@@ -123,6 +124,10 @@ Item {
                                 text: details
                                 color:"white"
                                 font.pixelSize:14
+
+                                elide: Text.ElideRight
+                                wrapMode: Text.NoWrap
+                                width: parent.width
                             }
                         }
                     }
