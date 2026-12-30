@@ -126,6 +126,7 @@ PopupWindow {
                     details: "Notifications muted"
                     isActive: false
                     nextButton: false
+                    noDetails:true
                 }
             }
         }
