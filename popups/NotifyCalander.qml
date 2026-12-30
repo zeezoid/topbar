@@ -1,6 +1,5 @@
 // import "../sections"
 // import "../services"
-import "popups"
 import "../components/calander"
 import QtQuick
 import Quickshell
