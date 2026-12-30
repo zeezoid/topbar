@@ -13,10 +13,16 @@ QuickSettingButton{
 
 
 
+note(in the pill):
 
-    property string icon : "../../assets/icons/test/help-about-symbolic.svg"
-    property string onClick : ""
-    property string pillColor : "#3584E4"
-    property bool filled : false
+when isActive: true
+    left:right = 7:2
+inside the left,
+    icon:text  = 3:4
+
+
+
+
+
 
   : (  i'll write this later
