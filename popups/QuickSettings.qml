@@ -14,6 +14,7 @@ PopupWindow {
     anchor.edges: Edges.Bottom | Edges.Right
     anchor.gravity: Edges.Bottom | Edges.Right
     // invisible rectangle
+    // implicitWidth: 480
     implicitWidth: 480
     implicitHeight: 430
 
@@ -56,28 +57,36 @@ PopupWindow {
         ColumnLayout{
             anchors.fill:parent
             anchors.margins:30
-            spacing:14
+            // spacing:14
+            spacing:10
 
-            TopRow{}
-            SettingSlider{}
+            TopRow{} // toprow
+            SettingSlider{} // audio-brightness sliders
 
             //first raw
             RowLayout{
-                spacing:14
-                QuickSettingButton{}
+                spacing:8
+                QuickSettingButton{
+                    icon: "../../assets/icons/network/network-wireless-signal-excellent-symbolic.svg"
+                }
                 QuickSettingButton{}
             }
             //second raw
             RowLayout{
-                spacing:14
+                spacing:8
                 QuickSettingButton{}
-                QuickSettingButton{}
+                QuickSettingButton{
+                    isActive:false
+                }
             }
             //third raw
             RowLayout{
-                spacing:14
+                spacing:8
                 QuickSettingButton{}
-                QuickSettingButton{}
+                QuickSettingButton{
+                    isActive:false
+                    nextButton:false
+                }
             }
         }
 
