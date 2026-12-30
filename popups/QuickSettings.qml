@@ -1,5 +1,5 @@
 // import "../sections"
-import "../services"
+// import "../services"
 import "../components/quicksettings"
 import QtQuick
 import Quickshell
@@ -80,7 +80,7 @@ PopupWindow {
                 }
 
                 QuickSettingButton {
-                    icon: "../../assets/icons/test/preview.svg"
+                    icon: "../../assets/icons/network/bluetooth-active-symbolic.svg"
                     name: "Bluetooth"
                     details: "Airpods"
                     isActive: true
@@ -93,7 +93,7 @@ PopupWindow {
                 spacing: 8
 
                 QuickSettingButton {
-                    icon: "../../assets/icons/test/preview.svg"
+                    icon: "../../assets/icons/network/airplane-mode-symbolic.svg"
                     name: "Airplane Mode"
                     details: "Disabled"
                     isActive: false
