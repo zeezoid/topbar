@@ -1,31 +1,31 @@
 import QtQuick
-import Quickshell
 import QtQuick.Layouts
 import QtQuick.Effects
+// import Quickshell
 
 Item {
     id: root
-
-
-
-    // assigning variables
-    property string icon : ""
-    property string onClick : ""
-    property string pillColor : "#3584E4"
-    property bool filled : false
-
-
-
     Layout.fillWidth: true
     implicitHeight: 60
 
-////////////// Background pill//////////////////////
+    // assigning variables
+    property string icon : "../../assets/icons/test/preview.svg"  // main icon
+    property string name : "NAME"  // name 
+    property string details : "setting details"  // details
+    property string pillColor : "#3584E4"
+    property bool isActive : true  // button state
+    property bool nextButton : true  // visibility of th nextButton
+
+
+
+////////////// Background pill ////////////////////
     Rectangle {
         id: pill
         anchors.fill: parent
-
-        color: "#67A2EA"
         radius: 50
+
+        color: isActive ? "#67A2EA" // underneath color for the seperating strip
+             : "#68686B"
     }
 
 ///////////////// Pill content  ///////////////////
@@ -40,84 +40,78 @@ Item {
             anchors.fill: parent
             spacing: 1
 
-        ///////// status part of the pill
+/////////// Left side of the pill //////////////////
             Rectangle{
                 Layout.fillWidth:true
                 Layout.fillHeight:true
-                // Layout.preferredWidth: 16
                 implicitWidth:7
+                // Layout.preferredWidth: 16
 
-                // color: "#3584E4"
-                color: pillColor
-                // color: "transparent"
                 topLeftRadius:50
                 bottomLeftRadius:50
+                color: isActive ? pillColor // bluish color if active else gray
+                     : "#48484B"
+                // color: "transparent"
 
-                // Text{
-                //     anchors.centerIn:parent
-                //     text:"lol"
-                // }
 
-                // status part of the pill inside layout
+            // Icon, Name, Details layout
                 RowLayout {
                     anchors.fill:parent
                     spacing:0
+
                     // icon
                     Rectangle{
                         Layout.fillHeight:true
                         Layout.fillWidth:true
                         implicitWidth:3
-                        // opacity:0.5
-                        // color:"green"
                         color:"transparent"
+                        // color:"green"
 
                         // image svg
                         Image {
                             anchors.centerIn:parent
-                            source: "../../assets/icons/network/network-wireless-signal-excellent-symbolic.svg"
-                            width: 25
-                            height: 25
+                            source: icon
+                            width: 24
+                            height: 24
                             visible:true
                         }
-
                     }
+                // layout for the name and the details
                     ColumnLayout{
                         spacing:0
                         implicitWidth:4
-                        // name
+
+                        // name 
                         Rectangle{
                             Layout.fillHeight:true
                             Layout.fillWidth:true
                             implicitWidth:6
-                            // color:"yellow"
                             color:"transparent"
-                            // opacity:0.5
+                            // color:"yellow"
 
-                            // tag
                             Text{
                                 anchors.left:parent.left
                                 anchors.bottom:parent.bottom
-                                text:"Wi-Fi"
+                                text: name
                                 color:"white"
-                                font.pixelSize:22
+                                font.pixelSize:21
                             }
                         }
-                        // status
+
+                        // details
                         Rectangle{
                             Layout.fillHeight:true
                             Layout.fillWidth:true
                             implicitWidth:5
-                            // color:"pink"
-                            // opacity:0.5
                             color:"transparent"
+                            // color:"pink"
 
-                            // name of it
                             Text{
                                 anchors.left:parent.left
                                 anchors.top:parent.top
-                                text:"Home 004"
+                                text: details
                                 color:"white"
-                                font.pixelSize:15
+                                font.pixelSize:14
                             }
                         }
                     }
@@ -125,19 +119,24 @@ Item {
             }
 
 
-//////////////////////////////////////////////////////////////
-       ///////////// go next part of the pill
+/////////// Right side of the pill //////////////////
+
+        // go next button
             Rectangle{
                 Layout.fillWidth:true
                 Layout.fillHeight:true
-                // Layout.preferredWidth: 8
+
                 implicitWidth:2
-
-
-                color: "#5396E8"
-                // color: "transparent"
                 topRightRadius:50
                 bottomRightRadius:50
+
+                visible : nextButton
+
+
+                // color: "#5396E8"
+                // color: "transparent"
+                color: isActive ? "#5396E8"
+                     : "#5A5A5E"
 
                 Image{
                     anchors.centerIn:parent
@@ -145,12 +144,11 @@ Item {
                     scale: 1.5
                 }
             }
-
+        }
+    }
 
 
 //////////////////////////////////////////////////////////////
-        }
-    }
 
     // Dedicated mask
     Rectangle {
@@ -172,4 +170,5 @@ Item {
         maskSource: pillMask
         maskEnabled: true
     }
+
 }
