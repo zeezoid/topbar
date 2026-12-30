@@ -15,7 +15,7 @@ PopupWindow {
     anchor.gravity: Edges.Bottom | Edges.Right
     // invisible rectangle
     // implicitWidth: 480
-    implicitWidth: 480
+    implicitWidth: 500
     implicitHeight: 430
 
     grabFocus: true // doesnt remove click/hover effect tho
