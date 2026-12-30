@@ -63,31 +63,128 @@ PopupWindow {
             TopRow{} // toprow
             SettingSlider{} // audio-brightness sliders
 
-            //first raw
-            RowLayout{
-                spacing:8
-                QuickSettingButton{
-                    icon: "../../assets/icons/network/network-wireless-signal-excellent-symbolic.svg"
-                }
-                QuickSettingButton{}
-            }
-            //second raw
-            RowLayout{
-                spacing:8
-                QuickSettingButton{}
-                QuickSettingButton{
-                    isActive:false
-                }
-            }
-            //third raw
-            RowLayout{
-                spacing:8
-                QuickSettingButton{}
-                QuickSettingButton{
-                    isActive:false
-                    nextButton:false
-                }
-            }
+            // //first raw
+            // RowLayout{
+            //     spacing:8
+            //     QuickSettingButton{
+            //         icon: "../../assets/icons/network/network-wireless-signal-excellent-symbolic.svg"
+            //         name:"Wi-Fi"
+            //         details:"home router 01"
+            //     }
+            //     QuickSettingButton{}
+            // }
+            // //second raw
+            // RowLayout{
+            //     spacing:8
+            //     QuickSettingButton{}
+            //     QuickSettingButton{
+            //         isActive:false
+            //     }
+            // }
+            // //third raw
+            // RowLayout{
+            //     spacing:8
+            //     QuickSettingButton{}
+            //     QuickSettingButton{
+            //         isActive:false
+            //         nextButton:false
+            //     }
+            // }
+
+
+
+
+
+
+
+
+
+// FIRST ROW — Active buttons
+RowLayout {
+    spacing: 8
+
+    QuickSettingButton {
+        icon: "../../assets/icons/test/preview.svg"
+        name: "Wi-Fi"
+        details: "Home router 01"
+        isActive: true
+        nextButton: true
+    }
+
+    QuickSettingButton {
+        icon: "../../assets/icons/test/preview.svg"
+        name: "Bluetooth"
+        details: "Airpods"
+        isActive: true
+        nextButton: true
+    }
+}
+
+// SECOND ROW — Active and inactive
+RowLayout {
+    spacing: 8
+
+    QuickSettingButton {
+        icon: "../../assets/icons/test/preview.svg"
+        name: "Airplane Mode"
+        details: "Disabled"
+        isActive: false
+        nextButton: false
+    }
+
+    QuickSettingButton {
+        icon: "../../assets/icons/test/preview.svg"
+        name: "Night Light"
+        details: "Enabled"
+        isActive: true
+        nextButton: false
+    }
+}
+
+// THIRD ROW — No next button
+RowLayout {
+    spacing: 8
+
+    QuickSettingButton {
+        icon: "../../assets/icons/test/preview.svg"
+        name: "Dark Mode"
+        details: "System appearance"
+        isActive: true
+        nextButton: false
+    }
+
+    QuickSettingButton {
+        icon: "../../assets/icons/test/preview.svg"
+        name: "Do Not Disturb"
+        details: "Notifications muted"
+        isActive: false
+        nextButton: false
+    }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
         }
 
     }

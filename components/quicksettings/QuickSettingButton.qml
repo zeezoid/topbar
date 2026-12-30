@@ -9,12 +9,12 @@ Item {
     implicitHeight: 60
 
     // assigning variables
-    property string icon : "../../assets/icons/test/preview.svg"  // main icon
-    property string name : "NAME"  // name 
+    property string icon : "../../assets/icons/test/preview.svg"  // main icon of the button
+    property string name : "NAME"  // name of the button
     property string details : "setting details"  // details
-    property string pillColor : "#3584E4"
-    property bool isActive : true  // button state
-    property bool nextButton : true  // visibility of th nextButton
+    property string pillColor : "#3584E4"  // color of the pill when isActive 
+    property bool isActive : true  // button state on-off (effects color)
+    property bool nextButton : true  // visibility of the nextButton
 
 
 
