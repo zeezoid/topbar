@@ -6,7 +6,8 @@ import QtQuick.Effects
 Item {
     id: root
     Layout.fillWidth: true
-    implicitHeight: 60
+    // implicitWidth: 230
+    implicitHeight: 58
 
     // assigning variables
     property string icon : "../../assets/icons/test/preview.svg"  // main icon of the button
@@ -44,7 +45,8 @@ Item {
             Rectangle{
                 Layout.fillWidth:true
                 Layout.fillHeight:true
-                implicitWidth:7
+                implicitWidth: nextButton ? 7
+                             : null
                 // Layout.preferredWidth: 16
 
                 topLeftRadius:50
@@ -63,7 +65,8 @@ Item {
                     Rectangle{
                         Layout.fillHeight:true
                         Layout.fillWidth:true
-                        implicitWidth:3
+                        implicitWidth: nextButton ? 3
+                                     : 2
                         color:"transparent"
                         // color:"green"
 
@@ -79,7 +82,8 @@ Item {
                 // layout for the name and the details
                     ColumnLayout{
                         spacing:0
-                        implicitWidth:4
+                        implicitWidth: nextButton ? 4
+                                     : 7
 
                         // name 
                         Rectangle{
@@ -94,7 +98,8 @@ Item {
                                 anchors.bottom:parent.bottom
                                 text: name
                                 color:"white"
-                                font.pixelSize:21
+                                font.pixelSize:20
+                                font.bold:true
                             }
                         }
 
