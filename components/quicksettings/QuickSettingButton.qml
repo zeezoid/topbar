@@ -13,10 +13,11 @@ Item {
     property string icon : "../../assets/icons/test/preview.svg"  // main icon of the button
     property string name : "NAME"  // name of the button
     property string details : "setting details"  // details
-    property string pillColor : "#3584E4"  // color of the pill when isActive 
+    // property string pillColor : "#3584E4"  // color of the pill when isActive 
     property bool isActive : true  // button state on-off (effects color)
     property bool nextButton : true  // visibility of the nextButton
     property bool noDetails : false  // visibility of the details
+    property string pillColor : "Red"  // color of the pill when isActive 
 
 
 
@@ -28,6 +29,7 @@ Item {
 
         color: isActive ? "#67A2EA" // underneath color for the seperating strip
              : "#68686B"
+
     }
 
 ///////////////// Pill content  ///////////////////
@@ -55,6 +57,16 @@ Item {
                 color: isActive ? pillColor // bluish color if active else gray
                      : "#48484B"
                 // color: "transparent"
+
+                // TODO fix the hover
+                // HoverHandler {
+                //     id: hoverHandler
+                //     onHoveredChanged: {
+                //         console.log("Button Hover:", hovered)
+                //         }
+                //     }
+                // color : hoverHandler.hovered ? "red"
+                //       : "blue"
 
 
             // Icon, Name, Details layout
@@ -188,3 +200,19 @@ Item {
     }
 
 }
+
+
+
+
+
+
+
+        // test with these for hover effects
+        // HoverHandler {
+        //     id: hoverHandler
+        //     onHoveredChanged: {
+        //         console.log("Button Hover:", hovered)
+        //         }
+        //     }
+        // color : hoverHandler.hovered ? "red"
+        //       : "blue"
