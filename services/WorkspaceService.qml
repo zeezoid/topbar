@@ -2,7 +2,7 @@
 // import "../../services"
 pragma Singleton
 import QtQuick
-import Quickshell.Hyprland
+// import Quickshell.Hyprland
 // import QtQuick.Layouts
 // import QtQuick.Controls
 // import Quickshell

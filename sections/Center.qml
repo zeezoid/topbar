@@ -9,13 +9,10 @@ Rectangle {
     id: dateTimeButton
     radius: 18
     implicitWidth: row.implicitWidth + 22
-    implicitHeight: row.implicitHeight + 5 // hover effect to stay within the topbar
+    implicitHeight: row.implicitHeight + 5 // hover effect to stay inside the topbar
     property bool isSelected: false
 
-    color: (hoverHandler.hovered || isSelected)
-        ? "#4D4B4A"
-        : "transparent"
-
+////////// style ///////////////////
     HoverHandler {
         id: hoverHandler
         onHoveredChanged: {
@@ -35,8 +32,13 @@ Rectangle {
         }
     }
 
+    color: (hoverHandler.hovered || isSelected)
+        ? "#4D4B4A"
+        : "transparent"
 
-    // content item
+
+
+//////// content  //////////////
     Row {
         id: row
         anchors.centerIn: parent
@@ -44,7 +46,7 @@ Rectangle {
         Clock{}
     }
 
-    // QuickSettings popup
+    // calandar and notification panel popup
     NotifyCalander {
         id: calender
         anchorItem: dateTimeButton

@@ -1,7 +1,6 @@
 import QtQuick
 
 Text {
-    // text: Qt.formatDateTime(new Date(), "ddd, dd MMM  hh:mm AP")
     text: Qt.formatDateTime(new Date(), "MMM dd   hh:mm AP")
     color: "#ffffff"
     font.pixelSize: 19

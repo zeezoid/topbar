@@ -7,7 +7,6 @@ Item{
     id: root
     property string state: batteryStateFile.text().trim()
     // icon state
-    // property string icon_state: capacity === 100 && state === "Full" ? "-charged"
     property string icon_state: capacity === 100 && state === "Full" ? "-charged"
                               : capacity >= 90 && state === "Charging" ? "-charged"
                               : state === "Charging" ? "-charging"
@@ -29,12 +28,12 @@ Item{
                         : capacity > 0 ? "../assets/icons/battery/battery-level-10" + icon_state + "-symbolic.svg" 
                         : "../assets/icons/battery/battery-level-0" + icon_state + "-symbolic.svg"
 
-    //read battery capacity file
+///// read battery capacity file  //////////
     FileView {
         id: batteryCapacityFile
         path: "/sys/class/power_supply/BAT0/capacity"
     }
-    //read battery state file
+///// read battery state file  ////////////
     FileView{
         id:batteryStateFile
         path: "/sys/class/power_supply/BAT0/status"

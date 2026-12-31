@@ -9,6 +9,7 @@ Rectangle {
     implicitHeight: row.implicitHeight + 8
     property bool isSelected: false
 
+////// style ////////////
     color: (hoverHandler.hovered || isSelected)
         ? "#4D4B4A"
         : "transparent"
@@ -33,7 +34,7 @@ Rectangle {
     }
 
 
-    // content row
+/////// content row ///////////
     Row {
         id: row
         anchors.centerIn: parent
@@ -49,7 +50,6 @@ Rectangle {
         anchorItem: rightSettingsButton
         visible: rightSettingsButton.isSelected
     }
-
-   }
+}
 
 

@@ -3,8 +3,8 @@ import QtQuick
 import Quickshell.Io
 // import Quickshell
 
-Item {
-
-    property bool isPopped : false
-
-}
+// Item {
+//
+//     property bool isPopped : false
+//
+// }

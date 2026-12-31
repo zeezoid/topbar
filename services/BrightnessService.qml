@@ -17,7 +17,7 @@ Item {
 
 
 
-    // get brightness
+/////// get brightness ///////////
     Process {
         id: getBrightness
         command: [
@@ -44,7 +44,7 @@ Item {
 
 
 
-    // set brightness
+//////// set brightness ////////////
     function setBrightness(value) {
         brightnessTimer.value = value
         brightnessTimer.restart()
@@ -72,73 +72,4 @@ Item {
     Process {
         id: setBrightnessProc
     }
-    ////
-
-
-
-
-
-
-        // onTriggered: {
-        //     setVolumeProc.command = [
-        //         "brightnessctl",
-        //         "set",
-        //         (value / 100).toString()
-        //     ]
-
-
-
-    //
-    // // set brightness
-    // function setBrightne(value) {
-    //     brightnessTimer.value = value
-    //     brightnessTimer.restart()
-    // }
-    //
-    // Timer {
-    //     id: brightnessTimer
-    //     interval: 60
-    //     repeat: false
-    //
-    //     property int value: 1
-    //
-    //     onTriggered: {
-    //         setVolumeProc.command = [
-    //             "brightnessctl",
-    //             "set",
-    //             "-n2",
-    //             value
-    //         ]
-    //
-    //         setVolumeProc.running = true
-    //     }
-    // }
-    //
-    // Process {
-    //     id: setVolumeProc
-    // }
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 }

@@ -10,17 +10,15 @@ Item {
     id: root
 
 
-
     property int volume: 0
-    // responsive icon
+///// responsive icons //////////
     property string icon : volume >= 80 ? "../assets/icons/audio/audio-volume-high-symbolic.svg"
                          : volume >= 50 ? "../assets/icons/audio/audio-volume-medium-symbolic.svg"
                          : volume > 0 ? "../assets/icons/audio/audio-volume-low-symbolic.svg"
                          : "../assets/icons/audio/audio-volume-muted-symbolic.svg"
 
 
-
-    // get volume
+///// get volume  ///////////
     Process {
         id: getVolume
         command: [
@@ -47,7 +45,7 @@ Item {
 
 
 
-    // set volume
+///////// set volume  ///////////////
     function setVolume(value) {
         volumeTimer.value = value
         volumeTimer.restart()
@@ -75,5 +73,4 @@ Item {
     Process {
         id: setVolumeProc
     }
-    //////
 }
