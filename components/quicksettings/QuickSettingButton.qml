@@ -13,11 +13,11 @@ Item {
     property string icon : "../../assets/icons/test/preview.svg"  // main icon of the button
     property string name : "NAME"  // name of the button
     property string details : "setting details"  // details
-    // property string pillColor : "#3584E4"  // color of the pill when isActive 
+    property string pillColor : "#3584E4"  // color of the pill when isActive 
     property bool isActive : true  // button state on-off (effects color)
     property bool nextButton : true  // visibility of the nextButton
     property bool noDetails : false  // visibility of the details
-    property string pillColor : "Red"  // color of the pill when isActive 
+    // property string pillColor : "Red"  // color of the pill when isActive 
 
 
 
@@ -37,7 +37,8 @@ Item {
         id: pillContent
         anchors.fill: pill
 
-        visible: false
+        // visible: false // check
+        opacity:0
         layer.enabled: true
 
         RowLayout {
@@ -50,23 +51,29 @@ Item {
                 Layout.fillHeight:true
                 implicitWidth: nextButton ? 7
                              : null
-                // Layout.preferredWidth: 16
 
                 topLeftRadius:50
                 bottomLeftRadius:50
-                color: isActive ? pillColor // bluish color if active else gray
-                     : "#48484B"
-                // color: "transparent"
 
-                // TODO fix the hover
-                // HoverHandler {
-                //     id: hoverHandler
-                //     onHoveredChanged: {
-                //         console.log("Button Hover:", hovered)
-                //         }
-                //     }
-                // color : hoverHandler.hovered ? "red"
-                //       : "blue"
+                // TODO add correct colors
+                HoverHandler {
+                    id: leftHoverHandler
+                    onHoveredChanged: {
+                        console.log("Button Hover:", hovered)
+                        }
+                    }
+                color : (isActive && !leftHoverHandler.hovered) ? pillColor
+                      : (isActive && leftHoverHandler.hovered)?  "red"
+                      : (!isActive && leftHoverHandler.hovered) ? "yellow" 
+                      : "#48484B" // normal not Active color
+                      
+                Behavior on color {
+                    ColorAnimation {
+                        duration: 200
+                        easing.type: Easing.InOutQuad
+                    }
+                }
+
 
 
             // Icon, Name, Details layout
@@ -160,16 +167,27 @@ Item {
 
                 visible : nextButton
 
-
-                // color: "#5396E8"
-                // color: "transparent"
-                color: isActive ? "#5396E8"
-                     : "#5A5A5E"
-
                 Image{
                     anchors.centerIn:parent
                     source:"../../assets/icons/navigation/go-next-symbolic.svg"
                     scale: 1.5
+                }
+
+                // TODO change to correct colors
+                HoverHandler {
+                    id: rightHoverHandler
+                    onHoveredChanged: {
+                        console.log("Button Hover:", hovered)
+                        }
+                    }
+                color : rightHoverHandler.hovered ? "green"
+                      : "#5396E8"
+                      
+                Behavior on color {
+                    ColorAnimation {
+                        duration: 200
+                        easing.type: Easing.InOutQuad
+                    }
                 }
             }
         }
@@ -200,19 +218,3 @@ Item {
     }
 
 }
-
-
-
-
-
-
-
-        // test with these for hover effects
-        // HoverHandler {
-        //     id: hoverHandler
-        //     onHoveredChanged: {
-        //         console.log("Button Hover:", hovered)
-        //         }
-        //     }
-        // color : hoverHandler.hovered ? "red"
-        //       : "blue"
