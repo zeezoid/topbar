@@ -63,7 +63,7 @@ Item {
                         }
                     }
                 color : (isActive && !leftHoverHandler.hovered) ? pillColor
-                      : (isActive && leftHoverHandler.hovered)?  "red"
+                      : (isActive && leftHoverHandler.hovered)?  "#468EE6"
                       : (!isActive && leftHoverHandler.hovered) ? "yellow" 
                       : "#48484B" // normal not Active color
                       
@@ -180,7 +180,7 @@ Item {
                         console.log("Button Hover:", hovered)
                         }
                     }
-                color : rightHoverHandler.hovered ? "green"
+                color : rightHoverHandler.hovered ? "#64A0EA"
                       : "#5396E8"
                       
                 Behavior on color {

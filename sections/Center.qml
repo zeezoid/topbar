@@ -32,9 +32,10 @@ Rectangle {
         }
     }
 
-    color: (hoverHandler.hovered || isSelected)
-        ? "#4D4B4A"
-        : "transparent"
+    color: (hoverHandler.hovered && !isSelected)? "#3B3938"
+         : (isSelected && hoverHandler.hovered) ? "#4D4B4A"
+         : (isSelected && !hoverHandler.hovered) ? "#4D4B4A"
+         : "transparent"
 
 
 
