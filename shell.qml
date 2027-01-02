@@ -1,16 +1,15 @@
 // import "modules"
 // import "popups"
 import "sections"
+// import QtQuick.Layouts
 import Quickshell
 import QtQuick
-// import Quickshell.Wayland // for Overlay
-// import QtQuick.Layouts
+import Quickshell.Wayland // for Overlay
 
 ShellRoot {
     property bool controlsOpen: false
 
     PanelWindow {
-    // Window {
         // implicitHeight: 50
         // color: "red"
         implicitHeight: 40
@@ -18,8 +17,8 @@ ShellRoot {
         anchors {top: true; left: true; right: true}
 
         // for overlay instead
-        // exclusiveZone: 0
-        // WlrLayershell.layer: WlrLayer.Overlay
+        exclusiveZone: 0
+        WlrLayershell.layer: WlrLayer.Overlay
 
         // visible bar
         Rectangle { 
